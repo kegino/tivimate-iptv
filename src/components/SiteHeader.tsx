@@ -8,11 +8,10 @@ import { cn } from "@/lib/utils";
 const NAV = [
   { to: "/", label: "Início" },
   { to: "/planos", label: "Planos" },
-  { to: "/beneficios", label: "Benefícios" },
   { to: "/como-funciona", label: "Como Funciona" },
   { to: "/teste", label: "Teste Grátis" },
-  { to: "/faq", label: "FAQ" },
   { to: "/blog", label: "Blog" },
+  { to: "/faq", label: "FAQ" },
   { to: "/contato", label: "Contato" },
 ] as const;
 
@@ -30,16 +29,16 @@ export function SiteHeader() {
   return (
     <header
       className={cn(
-        "fixed inset-x-0 top-0 z-50 transition-all duration-300",
+        "fixed inset-x-0 top-0 z-50 border-b transition-colors duration-200",
         scrolled
-          ? "bg-background/85 backdrop-blur-lg border-b border-white/5"
-          : "bg-transparent",
+          ? "bg-background/95 backdrop-blur-md border-white/10"
+          : "bg-background/75 backdrop-blur-sm border-white/5",
       )}
     >
       <div className="container-page flex h-16 items-center justify-between">
-        <Link to="/" className="flex items-center gap-2.5 font-display text-lg sm:text-xl font-bold" aria-label={`${SITE.brandName} — Início`}>
-          <img src="/logo.svg" alt="" width={36} height={36} className="size-9 drop-shadow-[0_0_12px_color-mix(in_oklab,var(--primary)_45%,transparent)]" />
-          <span className="tracking-tight">{SITE.brandName}</span>
+        <Link to="/" className="flex items-center gap-2.5 font-display text-lg font-bold" aria-label={`${SITE.brandName} - Início`}>
+          <img src="/logo.svg" alt="" width={32} height={32} className="size-8" />
+          <span className="tracking-tight text-foreground">{SITE.brandName}</span>
         </Link>
 
         <nav aria-label="Navegação principal" className="hidden lg:flex items-center gap-1">
@@ -63,7 +62,7 @@ export function SiteHeader() {
           type="button"
           aria-label={open ? "Fechar menu" : "Abrir menu"}
           aria-expanded={open}
-          className="lg:hidden inline-flex size-11 items-center justify-center rounded-md text-foreground hover:bg-white/5"
+          className="lg:hidden inline-flex size-10 items-center justify-center rounded-md text-foreground hover:bg-white/5"
           onClick={() => setOpen((v) => !v)}
         >
           {open ? <X className="size-5" /> : <Menu className="size-5" />}
@@ -71,14 +70,14 @@ export function SiteHeader() {
       </div>
 
       {open && (
-        <div className="lg:hidden border-t border-white/5 bg-background/95 backdrop-blur-lg">
+        <div className="lg:hidden border-t border-white/10 bg-background">
           <nav aria-label="Menu móvel" className="container-page py-4 flex flex-col gap-1">
             {NAV.map((item) => (
               <Link
                 key={item.to}
                 to={item.to}
                 onClick={() => setOpen(false)}
-                className="rounded-md px-3 py-3 text-base font-medium text-muted-foreground hover:bg-white/5 hover:text-foreground"
+                className="rounded-md px-3 py-2.5 text-base font-medium text-muted-foreground hover:bg-white/5 hover:text-foreground"
                 activeProps={{ className: "text-foreground bg-white/5" }}
               >
                 {item.label}

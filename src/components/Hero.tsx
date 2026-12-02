@@ -1,4 +1,4 @@
-import { CheckCircle2, Star } from "lucide-react";
+import { Check, ArrowRight } from "lucide-react";
 import heroBg from "@/assets/hero-bg.webp";
 import { WhatsAppButton } from "./WhatsAppButton";
 import { SITE } from "@/content/site";
@@ -6,73 +6,64 @@ import { SITE } from "@/content/site";
 export function Hero() {
   if (SITE.layoutVariant === "split") {
     return (
-      <section className="relative isolate overflow-hidden pt-20">
-        <img
-          src={heroBg}
-          alt={SITE.heroAlt}
-          width={1920}
-          height={1080}
-          decoding="async"
-          fetchPriority="high"
-          className="absolute inset-0 -z-10 h-full w-full object-cover opacity-35"
-        />
-        <div className="absolute inset-0 -z-10 bg-gradient-to-b from-background/85 via-background/75 to-background" aria-hidden="true" />
-        <div className="absolute inset-0 -z-10 bg-gradient-to-r from-background via-background/70 to-transparent" aria-hidden="true" />
-
-        <div className="container-page relative py-16 sm:py-24 lg:py-28 grid gap-10 lg:grid-cols-12 lg:items-center">
+      <section className="relative isolate border-b border-white/8 pt-20">
+        <div className="container-page py-12 sm:py-16 lg:py-20 grid gap-10 lg:grid-cols-12 lg:items-center">
           <div className="lg:col-span-7">
-            <div className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-1.5 text-xs font-medium text-muted-foreground backdrop-blur-md">
-              <span className="size-2 rounded-full bg-whatsapp animate-pulse" aria-hidden="true" />
+            <p className="text-xs font-semibold uppercase tracking-widest text-primary">
               {SITE.heroBadge}
-            </div>
+            </p>
 
-            <h1 className="mt-6 font-display text-4xl font-bold leading-[1.06] tracking-tight sm:text-5xl lg:text-6xl">
-              {SITE.heroTitleStart} <span className="gradient-text">{SITE.heroTitleHighlight}</span>{" "}
-              <span className="block text-foreground">{SITE.heroTitleEnd}</span>
+            <h1 className="mt-3 font-display text-3xl font-bold leading-tight tracking-tight text-foreground sm:text-5xl">
+              {SITE.heroTitleStart}{" "}
+              <span className="text-primary">{SITE.heroTitleHighlight}</span>{" "}
+              {SITE.heroTitleEnd}
             </h1>
 
-            <p className="mt-5 max-w-2xl text-lg text-muted-foreground sm:text-xl leading-relaxed">
+            <p className="mt-4 max-w-xl text-base text-muted-foreground sm:text-lg leading-relaxed">
               {SITE.heroLead}
             </p>
 
-            <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:gap-4">
+            <div className="mt-7 flex flex-col gap-3 sm:flex-row">
               <WhatsAppButton keyword={SITE.whatsappDefaultKeyword} label={SITE.heroPrimaryCta} variant="whatsapp" size="lg" />
-              <WhatsAppButton keyword={`Assinatura ${SITE.brandName}`} label={SITE.heroSecondaryCta} variant="primary" size="lg" />
+              <WhatsAppButton keyword={`Assinatura ${SITE.brandName}`} label={SITE.heroSecondaryCta} variant="secondary" size="lg" />
             </div>
 
-            <div className="mt-8 flex flex-wrap items-center gap-4 text-sm text-muted-foreground">
-              <div className="flex items-center gap-1" aria-label="Avaliação 4,9 de 5 estrelas">
-                {Array.from({ length: 5 }).map((_, i) => (
-                  <Star key={i} className="size-4 fill-gold text-gold" aria-hidden="true" />
-                ))}
-                <span className="ml-1.5 font-semibold text-foreground">4,9/5</span>
-              </div>
-              <span aria-hidden="true">•</span>
-              <span>Mais de <strong className="text-foreground">{SITE.ratingCount}</strong> clientes ativos</span>
-            </div>
-          </div>
-
-          <aside className="lg:col-span-5 glass-card rounded-3xl p-7 sm:p-8 border border-white/10 shadow-card">
-            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-primary">Resumo da Assinatura</p>
-            <h2 className="mt-2 font-display text-2xl font-bold">Pronto em poucos minutos</h2>
-            <dl className="mt-6 grid grid-cols-2 gap-4">
+            <dl className="mt-9 grid grid-cols-2 gap-4 border-t border-white/10 pt-6 sm:grid-cols-4">
               {SITE.heroSpecs.map((spec) => (
-                <div key={spec.label} className="rounded-xl bg-white/5 p-3.5 border border-white/5">
+                <div key={spec.label}>
                   <dt className="text-xs text-muted-foreground">{spec.label}</dt>
-                  <dd className="mt-1 font-display text-lg font-bold text-foreground">{spec.value}</dd>
-                  <p className="mt-0.5 text-xs text-muted-foreground">{spec.detail}</p>
+                  <dd className="mt-0.5 font-display text-lg font-bold text-foreground">{spec.value}</dd>
                 </div>
               ))}
             </dl>
-            <ul className="mt-6 space-y-2 text-sm text-muted-foreground">
-              {SITE.planFeatures.slice(0, 4).map((feat) => (
-                <li key={feat} className="flex items-center gap-2">
-                  <CheckCircle2 className="size-4 shrink-0 text-whatsapp" aria-hidden="true" />
-                  <span>{feat}</span>
-                </li>
-              ))}
-            </ul>
-          </aside>
+          </div>
+
+          <div className="lg:col-span-5">
+            <div className="overflow-hidden rounded-xl border border-white/10 bg-card">
+              <div className="aspect-[16/10] overflow-hidden">
+                <img
+                  src={heroBg}
+                  alt={SITE.heroAlt}
+                  width={1600}
+                  height={900}
+                  decoding="async"
+                  fetchPriority="high"
+                  className="h-full w-full object-cover"
+                />
+              </div>
+              <div className="p-5 border-t border-white/8">
+                <p className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">Incluído no teste e nos planos</p>
+                <ul className="mt-3 grid grid-cols-1 gap-2 text-sm text-muted-foreground sm:grid-cols-2">
+                  {SITE.planFeatures.slice(0, 4).map((feat) => (
+                    <li key={feat} className="flex items-center gap-2">
+                      <Check className="size-4 shrink-0 text-primary" aria-hidden="true" />
+                      <span>{feat}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
     );
@@ -80,45 +71,50 @@ export function Hero() {
 
   if (SITE.layoutVariant === "spotlight") {
     return (
-      <section className="relative isolate overflow-hidden pt-20">
+      <section className="relative isolate overflow-hidden border-b border-white/8 pt-20">
         <img
           src={heroBg}
           alt={SITE.heroAlt}
-          width={1920}
-          height={1080}
+          width={1600}
+          height={900}
           decoding="async"
           fetchPriority="high"
-          className="absolute inset-0 -z-10 h-full w-full object-cover opacity-40"
+          className="absolute inset-0 -z-10 h-full w-full object-cover opacity-25"
         />
-        <div className="absolute inset-0 -z-10 bg-gradient-to-b from-background/80 via-background/70 to-background" aria-hidden="true" />
+        <div className="absolute inset-0 -z-10 bg-gradient-to-r from-background via-background/90 to-background/65" aria-hidden="true" />
 
-        <div className="container-page relative py-16 sm:py-24">
-          <div className="mx-auto max-w-4xl text-center">
-            <div className="inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-4 py-1.5 text-xs font-semibold text-primary backdrop-blur-md">
-              <span className="size-2 rounded-full bg-whatsapp animate-pulse" aria-hidden="true" />
+        <div className="container-page py-14 sm:py-20 lg:py-24">
+          <div className="max-w-3xl">
+            <p className="text-xs font-semibold uppercase tracking-widest text-primary">
               {SITE.heroBadge}
-            </div>
+            </p>
 
-            <h1 className="mt-6 font-display text-4xl font-bold leading-[1.05] tracking-tight sm:text-6xl">
-              {SITE.heroTitleStart} <span className="gradient-text">{SITE.heroTitleHighlight}</span>
-              <span className="block text-foreground">{SITE.heroTitleEnd}</span>
+            <h1 className="mt-3 font-display text-3xl font-bold leading-tight tracking-tight text-foreground sm:text-5xl lg:text-6xl">
+              {SITE.heroTitleStart}{" "}
+              <span className="text-primary">{SITE.heroTitleHighlight}</span>{" "}
+              {SITE.heroTitleEnd}
             </h1>
 
-            <p className="mx-auto mt-5 max-w-2xl text-lg text-muted-foreground sm:text-xl">
+            <p className="mt-5 max-w-2xl text-base text-muted-foreground sm:text-lg leading-relaxed">
               {SITE.heroLead}
             </p>
 
-            <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row sm:gap-4">
+            <div className="mt-7 flex flex-col gap-3 sm:flex-row">
               <WhatsAppButton keyword={SITE.whatsappDefaultKeyword} label={SITE.heroPrimaryCta} variant="whatsapp" size="lg" />
-              <WhatsAppButton keyword={`Assinatura ${SITE.brandName}`} label={SITE.heroSecondaryCta} variant="primary" size="lg" />
+              <a
+                href="#planos"
+                className="inline-flex items-center justify-center gap-2 rounded-lg border border-white/15 bg-white/5 px-5 py-3 text-base font-semibold text-foreground hover:bg-white/10 transition-colors"
+              >
+                Ver planos e valores <ArrowRight className="size-4" aria-hidden="true" />
+              </a>
             </div>
           </div>
 
-          <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-12 grid gap-px overflow-hidden rounded-xl border border-white/10 bg-white/10 sm:grid-cols-2 lg:grid-cols-4">
             {SITE.heroSpecs.map((spec) => (
-              <div key={spec.label} className="glass-card rounded-2xl p-5 text-center border border-white/10">
-                <p className="text-xs font-medium uppercase tracking-wider text-primary">{spec.label}</p>
-                <p className="mt-1 font-display text-2xl font-bold text-foreground">{spec.value}</p>
+              <div key={spec.label} className="bg-card/95 p-5">
+                <p className="text-xs font-medium text-muted-foreground">{spec.label}</p>
+                <p className="mt-1 font-display text-xl font-bold text-foreground">{spec.value}</p>
                 <p className="mt-1 text-xs text-muted-foreground">{spec.detail}</p>
               </div>
             ))}
@@ -128,51 +124,43 @@ export function Hero() {
     );
   }
 
-  // Default "centered" (Lotus signature layout)
+  // "centered" — grounded dark banner without glowing pills or star spam
   return (
-    <section className="relative isolate overflow-hidden pt-16">
+    <section className="relative isolate overflow-hidden border-b border-white/8 pt-20">
       <img
         src={heroBg}
         alt={SITE.heroAlt}
-        width={1920}
-        height={1080}
+        width={1600}
+        height={900}
         decoding="async"
         fetchPriority="high"
-        className="absolute inset-0 -z-10 h-full w-full object-cover"
+        className="absolute inset-0 -z-10 h-full w-full object-cover opacity-30"
       />
-      <div className="absolute inset-0 -z-10 bg-gradient-to-b from-background/80 via-background/60 to-background" aria-hidden="true" />
-      <div className="absolute inset-0 -z-10 bg-gradient-to-r from-background/65 via-transparent to-background/65" aria-hidden="true" />
-      <div className="absolute inset-0 -z-10 bg-black/20" aria-hidden="true" />
+      <div className="absolute inset-0 -z-10 bg-gradient-to-b from-background/80 via-background/80 to-background" aria-hidden="true" />
 
-      <div className="container-page relative flex min-h-[calc(100vh-4rem)] flex-col items-center justify-center py-20 text-center sm:py-28">
-        <div className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-1.5 text-xs font-medium text-muted-foreground backdrop-blur-md">
-          <span className="size-2 rounded-full bg-whatsapp animate-pulse" aria-hidden="true" />
-          {SITE.heroBadge}
-        </div>
+      <div className="container-page py-16 sm:py-24 text-center">
+        <div className="mx-auto max-w-3xl">
+          <p className="text-xs font-semibold uppercase tracking-widest text-primary">
+            {SITE.heroBadge}
+          </p>
 
-        <h1 className="mt-6 font-display text-4xl font-bold leading-[1.05] tracking-tight sm:text-6xl md:text-7xl">
-          {SITE.heroTitleStart} <span className="gradient-text">{SITE.heroTitleHighlight}</span>
-          <span className="block text-foreground">{SITE.heroTitleEnd}</span>
-        </h1>
+          <h1 className="mt-4 font-display text-4xl font-bold leading-tight tracking-tight text-foreground sm:text-5xl md:text-6xl">
+            {SITE.heroTitleStart}{" "}
+            <span className="text-primary">{SITE.heroTitleHighlight}</span>{" "}
+            {SITE.heroTitleEnd}
+          </h1>
 
-        <p className="mt-6 max-w-2xl text-lg text-muted-foreground sm:text-xl">
-          {SITE.heroLead}
-        </p>
+          <p className="mx-auto mt-5 max-w-2xl text-base text-muted-foreground sm:text-lg leading-relaxed">
+            {SITE.heroLead}
+          </p>
 
-        <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:gap-4">
-          <WhatsAppButton keyword={SITE.whatsappDefaultKeyword} label={SITE.heroPrimaryCta} variant="whatsapp" size="lg" />
-          <WhatsAppButton keyword={`Assinatura ${SITE.brandName}`} label={SITE.heroSecondaryCta} variant="primary" size="lg" />
-        </div>
-
-        <div className="mt-8 flex flex-col items-center gap-2">
-          <div className="flex items-center gap-1" aria-label="Avaliação 4,9 de 5 estrelas">
-            {Array.from({ length: 5 }).map((_, i) => (
-              <Star key={i} className="size-5 fill-gold text-gold" aria-hidden="true" />
-            ))}
-            <span className="ml-2 font-semibold text-foreground">4,9/5</span>
+          <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
+            <WhatsAppButton keyword={SITE.whatsappDefaultKeyword} label={SITE.heroPrimaryCta} variant="whatsapp" size="lg" />
+            <WhatsAppButton keyword={`Assinatura ${SITE.brandName}`} label={SITE.heroSecondaryCta} variant="secondary" size="lg" />
           </div>
-          <p className="text-sm text-muted-foreground">
-            Mais de <strong className="text-foreground">{SITE.ratingCount} clientes</strong> satisfeitos usando {SITE.brandName}
+
+          <p className="mt-6 text-xs text-muted-foreground">
+            Atendimento diário pelo WhatsApp · 2 telas simultâneas · Sem fidelidade
           </p>
         </div>
       </div>

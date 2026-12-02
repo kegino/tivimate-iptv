@@ -1,5 +1,4 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { Sparkles } from "lucide-react";
 import { pageMeta } from "@/lib/seo";
 import { SectionHeading } from "@/components/SectionHeading";
 import { Breadcrumb } from "@/components/Breadcrumb";
@@ -10,8 +9,8 @@ import { SITE } from "@/content/site";
 export const Route = createFileRoute("/beneficios")({
   head: () =>
     pageMeta({
-      title: `Benefícios — ${SITE.brandName}`,
-      description: `Veja por que escolher ${SITE.brandName}: ${SITE.benefitsDescription}`,
+      title: `Recursos e Benefícios | ${SITE.brandName}`,
+      description: `Veja os recursos de ${SITE.brandName}: ${SITE.benefitsDescription}`,
       path: "/beneficios",
     }),
   component: BeneficiosPage,
@@ -20,37 +19,38 @@ export const Route = createFileRoute("/beneficios")({
 function BeneficiosPage() {
   return (
     <div className="pt-24">
-      <div className="container-page py-14">
+      <div className="container-page py-8">
         <Breadcrumb items={[{ label: "Início", to: "/" }, { label: "Benefícios" }]} />
       </div>
       <section className="container-page pb-20">
         <SectionHeading
           eyebrow={SITE.benefitsEyebrow}
-          title={<>{SITE.benefitsTitleStart} <span className="gradient-text">{SITE.benefitsTitleHighlight}</span></>}
+          title={
+            <>
+              {SITE.benefitsTitleStart}{" "}
+              <span className="text-primary">{SITE.benefitsTitleHighlight}</span>
+            </>
+          }
           description={SITE.benefitsDescription}
         />
-        <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {SITE.benefits.map(({ icon, title, desc }) => (
-            <article key={title} className="glass-card rounded-2xl p-6 hover:-translate-y-1 transition-all hover:border-primary/30">
-              <div className="grid size-11 place-items-center rounded-xl bg-primary/15 text-primary">
+            <article key={title} className="rounded-xl border border-white/10 bg-card/70 p-6">
+              <div className="flex items-center gap-2.5 text-primary">
                 <FeatureIcon name={icon} className="size-5" />
+                <h2 className="font-display text-lg font-semibold text-foreground">{title}</h2>
               </div>
-              <h2 className="mt-4 font-display text-lg font-semibold">{title}</h2>
-              <p className="mt-2 text-sm text-muted-foreground leading-relaxed">{desc}</p>
+              <p className="mt-3 text-sm text-muted-foreground leading-relaxed">{desc}</p>
             </article>
           ))}
         </div>
 
-        <div className="mt-16 glass-card rounded-2xl p-10 text-center relative overflow-hidden">
-          <div className="absolute inset-0 bg-gradient-to-br from-primary/20 to-transparent" aria-hidden="true" />
-          <div className="relative">
-            <Sparkles className="mx-auto size-8 text-accent" aria-hidden="true" />
-            <h2 className="mt-4 font-display text-3xl font-bold">Teste a qualidade de {SITE.brandName} na prática</h2>
-            <p className="mt-3 text-muted-foreground">Sem cadastro de cartão — peça seu acesso de teste pelo WhatsApp em minutos.</p>
-            <div className="mt-6">
-              <WhatsAppButton keyword={SITE.whatsappDefaultKeyword} label="Solicitar Teste Grátis" variant="whatsapp" size="lg" />
-            </div>
+        <div className="mt-14 rounded-xl border border-white/10 bg-card p-8 flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
+          <div>
+            <h2 className="font-display text-2xl font-bold">Teste antes de assinar</h2>
+            <p className="mt-1.5 text-sm text-muted-foreground">Sem cadastro de cartão. A liberação é feita pelo WhatsApp em minutos.</p>
           </div>
+          <WhatsAppButton keyword={SITE.whatsappDefaultKeyword} label="Solicitar Teste Grátis" variant="whatsapp" size="lg" />
         </div>
       </section>
     </div>

@@ -49,7 +49,7 @@ export const SITE: SiteConfig = {
   "benefitsEyebrow": "Feito para usuários exigentes",
   "benefitsTitleStart": "A lista perfeita para o",
   "benefitsTitleHighlight": "TiviMate Player",
-  "benefitsDescription": "O TiviMate é considerado o player mais fluido para Android TV — e nossa lista entrega EPG e streams à altura.",
+  "benefitsDescription": "O TiviMate é considerado o player mais fluido para Android TV, e nossa lista entrega EPG e streams à altura.",
   "benefits": [
     {
       "icon": "tv",
@@ -221,7 +221,7 @@ export const SITE: SiteConfig = {
   "homeFaq": [
     {
       "q": "O aplicativo TiviMate já vem com canais?",
-      "a": "Não. O TiviMate é apenas o player (reprodutor). Você precisa adicionar uma lista IPTV via Xtream Codes ou M3U — exatamente o acesso que fornecemos."
+      "a": "Não. O TiviMate é apenas o player (reprodutor). Você precisa adicionar uma lista IPTV via Xtream Codes ou M3U, exatamente o acesso que fornecemos."
     },
     {
       "q": "Funciona na versão gratuita do TiviMate?",
@@ -251,7 +251,7 @@ export const SITE: SiteConfig = {
     },
     {
       "q": "Como instalar TiviMate no Fire TV Stick?",
-      "a": "Use o app Downloader na loja da Amazon para baixar o APK oficial do TiviMate — orientamos passo a passo no WhatsApp."
+      "a": "Use o app Downloader na loja da Amazon para baixar o APK oficial do TiviMate, orientamos passo a passo no WhatsApp."
     },
     {
       "q": "Qual a diferença entre TiviMate e Smarters?",

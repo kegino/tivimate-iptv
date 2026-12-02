@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { Sparkles, ArrowRight, Clock } from "lucide-react";
+import { ArrowRight, Clock } from "lucide-react";
 import { canonicalUrl, pageMeta, SITE_URL } from "@/lib/seo";
 import { Hero } from "@/components/Hero";
 import { SectionHeading } from "@/components/SectionHeading";
@@ -30,7 +30,7 @@ export const Route = createFileRoute("/")({
         children: JSON.stringify({
           "@context": "https://schema.org",
           "@type": "Product",
-          name: `${SITE.brandName} — IPTV Premium`,
+          name: `${SITE.brandName} IPTV`,
           category: "Streaming IPTV",
           brand: { "@type": "Brand", name: SITE.brandName },
           description: SITE.homeDescription,
@@ -77,7 +77,7 @@ export const Route = createFileRoute("/")({
         children: JSON.stringify({
           "@context": "https://schema.org",
           "@type": "ItemList",
-          name: `Artigos recentes — ${SITE.brandName}`,
+          name: `Artigos recentes de ${SITE.brandName}`,
           itemListElement: POSTS.slice(0, 6).map((p, i) => ({
             "@type": "ListItem",
             position: i + 1,
@@ -91,201 +91,270 @@ export const Route = createFileRoute("/")({
   component: Index,
 });
 
-function Index() {
-  const isBento = SITE.layoutVariant === "spotlight";
+function BenefitsSection() {
   const isSplit = SITE.layoutVariant === "split";
-
   return (
-    <>
-      <Hero />
-
-      {/* Benefits */}
-      <section className="py-20 sm:py-24">
-        <div className="container-page">
-          <SectionHeading
-            eyebrow={SITE.benefitsEyebrow}
-            title={<>{SITE.benefitsTitleStart} <span className="gradient-text">{SITE.benefitsTitleHighlight}</span></>}
-            description={SITE.benefitsDescription}
-            center={!isSplit}
-          />
-          <div className={cn("mt-14 grid gap-5", isSplit ? "sm:grid-cols-2" : "sm:grid-cols-2 lg:grid-cols-3")}>
-            {SITE.benefits.map(({ icon, title, desc }, idx) => (
-              <article
-                key={title}
-                className={cn(
-                  "glass-card rounded-2xl p-6 transition-all hover:-translate-y-1 hover:border-primary/30",
-                  isBento && idx < 2 && "lg:col-span-1 sm:col-span-2 bg-gradient-to-br from-primary/10 via-card to-card border-primary/20",
-                )}
-              >
-                <div className="grid size-11 place-items-center rounded-xl bg-primary/15 text-primary">
-                  <FeatureIcon name={icon} className="size-5" />
-                </div>
-                <h3 className="mt-4 font-display text-lg font-semibold">{title}</h3>
-                <p className="mt-2 text-sm text-muted-foreground leading-relaxed">{desc}</p>
-              </article>
-            ))}
-          </div>
+    <section className="py-16 sm:py-20 border-t border-white/8">
+      <div className="container-page">
+        <SectionHeading
+          eyebrow={SITE.benefitsEyebrow}
+          title={
+            <>
+              {SITE.benefitsTitleStart}{" "}
+              <span className="text-primary">{SITE.benefitsTitleHighlight}</span>
+            </>
+          }
+          description={SITE.benefitsDescription}
+        />
+        <div
+          className={cn(
+            "mt-10 grid gap-6",
+            isSplit ? "sm:grid-cols-2" : "sm:grid-cols-2 lg:grid-cols-3",
+          )}
+        >
+          {SITE.benefits.map(({ icon, title, desc }) => (
+            <article
+              key={title}
+              className="border-t border-white/12 pt-5"
+            >
+              <div className="flex items-center gap-2.5 text-primary">
+                <FeatureIcon name={icon} className="size-4.5 shrink-0" />
+                <h3 className="font-display text-base font-semibold text-foreground">{title}</h3>
+              </div>
+              <p className="mt-2 text-sm text-muted-foreground leading-relaxed">{desc}</p>
+            </article>
+          ))}
         </div>
-      </section>
+      </div>
+    </section>
+  );
+}
 
-      {/* Niche Highlight */}
-      <section className="py-16 sm:py-24 border-t border-white/5">
-        <div className="container-page">
-          <SectionHeading
-            eyebrow={SITE.nicheEyebrow}
-            title={SITE.nicheTitle}
-            description={SITE.nicheDescription}
-          />
-          <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+function NicheSection() {
+  return (
+    <section className="py-16 sm:py-20 border-t border-white/8 bg-card/25">
+      <div className="container-page">
+        <SectionHeading
+          eyebrow={SITE.nicheEyebrow}
+          title={SITE.nicheTitle}
+          description={SITE.nicheDescription}
+        />
+        <div className="mt-10 overflow-hidden rounded-xl border border-white/10 bg-card/80">
+          <div className="grid divide-y divide-white/8 sm:grid-cols-2 sm:divide-y-0 sm:divide-x lg:grid-cols-4">
             {SITE.nicheCards.map((card) => (
-              <div key={card.label} className="glass-card rounded-2xl p-6 border border-white/10">
-                <p className="text-xs font-semibold uppercase tracking-wider text-primary">{card.label}</p>
-                <p className="mt-2 font-display text-2xl font-bold text-foreground">{card.value}</p>
+              <div key={card.label} className="p-6">
+                <p className="text-xs font-medium uppercase tracking-wider text-muted-foreground">
+                  {card.label}
+                </p>
+                <p className="mt-1.5 font-display text-xl font-bold text-primary">{card.value}</p>
                 <p className="mt-2 text-sm text-muted-foreground leading-relaxed">{card.detail}</p>
               </div>
             ))}
           </div>
-          {SITE.extraPages.length > 0 && (
-            <div className="mt-8 flex flex-wrap justify-center gap-3">
-              {SITE.extraPages.map((ep) => (
-                <a
-                  key={ep.slug}
-                  href={`/${ep.slug}`}
-                  className="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/5 px-4 py-2 text-xs font-medium text-muted-foreground hover:border-primary/40 hover:text-foreground transition-colors"
-                >
-                  {ep.label} <ArrowRight className="size-3.5 text-primary" aria-hidden="true" />
-                </a>
-              ))}
-            </div>
-          )}
         </div>
-      </section>
+        {SITE.extraPages.length > 0 && (
+          <div className="mt-6 flex flex-wrap gap-2.5">
+            {SITE.extraPages.map((ep) => (
+              <a
+                key={ep.slug}
+                href={`/${ep.slug}`}
+                className="inline-flex items-center gap-1.5 rounded-lg border border-white/10 bg-card px-3.5 py-2 text-xs font-medium text-muted-foreground hover:border-primary/40 hover:text-foreground transition-colors"
+              >
+                {ep.label} <ArrowRight className="size-3.5 text-primary" aria-hidden="true" />
+              </a>
+            ))}
+          </div>
+        )}
+      </div>
+    </section>
+  );
+}
 
-      {/* Plans */}
-      <section id="planos" className="py-20 sm:py-24 border-t border-white/5">
-        <div className="container-page">
+function PlansSection() {
+  return (
+    <section id="planos" className="py-16 sm:py-20 border-t border-white/8">
+      <div className="container-page">
+        <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
           <SectionHeading
             eyebrow={SITE.plansEyebrow}
             title={SITE.plansTitle}
             description={SITE.plansDescription}
           />
-          <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            {SITE.plans.map((p) => <PlanCard key={p.id} plan={p} />)}
-          </div>
-          <div className="mt-10 text-center">
-            <Link to="/planos" className="inline-flex items-center gap-1.5 text-sm font-medium text-primary hover:underline">
-              Ver detalhes completos dos planos <ArrowRight className="size-4" aria-hidden="true" />
-            </Link>
-          </div>
+          <Link
+            to="/planos"
+            className="inline-flex items-center gap-1.5 text-sm font-medium text-primary hover:underline shrink-0"
+          >
+            Comparar planos <ArrowRight className="size-4" aria-hidden="true" />
+          </Link>
         </div>
-      </section>
+        <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          {SITE.plans.map((p) => (
+            <PlanCard key={p.id} plan={p} />
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
 
-      {/* How it works */}
-      <section className="py-20 sm:py-24 border-t border-white/5">
-        <div className="container-page">
+function StepsSection() {
+  return (
+    <section className="py-16 sm:py-20 border-t border-white/8">
+      <div className="container-page">
+        <SectionHeading eyebrow={SITE.stepsEyebrow} title={SITE.stepsTitle} />
+        <ol className="mt-10 grid gap-6 md:grid-cols-3">
+          {SITE.steps.map((s) => (
+            <li key={s.n} className="rounded-xl border border-white/10 bg-card/70 p-6">
+              <span className="inline-flex size-8 items-center justify-center rounded-md bg-primary/15 font-display text-sm font-bold text-primary">
+                {s.n}
+              </span>
+              <h3 className="mt-4 font-display text-lg font-semibold text-foreground">{s.title}</h3>
+              <p className="mt-2 text-sm text-muted-foreground leading-relaxed">{s.desc}</p>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </section>
+  );
+}
+
+function BlogSection() {
+  return (
+    <section className="py-16 sm:py-20 border-t border-white/8">
+      <div className="container-page">
+        <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4">
           <SectionHeading
-            eyebrow={SITE.stepsEyebrow}
-            title={SITE.stepsTitle}
+            eyebrow="Blog"
+            title="Guias e tutoriais"
+            description={`Artigos práticos de ${SITE.brandName} para configurar seus aparelhos e evitar travamentos.`}
           />
-          <div className="mt-14 grid gap-6 md:grid-cols-3">
-            {SITE.steps.map((s) => (
-              <div key={s.n} className="relative glass-card rounded-2xl p-7">
-                <span className="font-display text-4xl font-bold gradient-text">{s.n}</span>
-                <h3 className="mt-3 font-display text-xl font-semibold">{s.title}</h3>
-                <p className="mt-2 text-sm text-muted-foreground leading-relaxed">{s.desc}</p>
-              </div>
-            ))}
-          </div>
+          <Link
+            to="/blog"
+            className="inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:underline shrink-0"
+          >
+            Ver todos os {POSTS.length} artigos <ArrowRight className="size-4" aria-hidden="true" />
+          </Link>
         </div>
-      </section>
-
-      {/* Latest Blog Posts */}
-      <section className="py-20 sm:py-24 border-t border-white/5">
-        <div className="container-page">
-          <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4">
-            <SectionHeading
-              eyebrow="Blog &amp; Guias"
-              title="Tutoriais e guias atualizados"
-              description={`Conteúdo especializado de ${SITE.brandName} para configurar e aproveitar melhor sua TV e seus aparelhos.`}
-              center={false}
-            />
-            <Link to="/blog" className="inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:underline shrink-0">
-              Ver todos os {POSTS.length} artigos <ArrowRight className="size-4" aria-hidden="true" />
+        <div className="mt-10 grid gap-6 md:grid-cols-3">
+          {POSTS.slice(0, 3).map((post) => (
+            <Link
+              key={post.slug}
+              to="/blog/$slug"
+              params={{ slug: post.slug }}
+              className="group overflow-hidden rounded-xl border border-white/10 bg-card/70 flex flex-col transition-colors hover:border-primary/40"
+            >
+              <div className="aspect-[16/10] overflow-hidden bg-secondary">
+                <img
+                  src={post.image}
+                  alt={post.imageAlt}
+                  loading="lazy"
+                  decoding="async"
+                  width={1280}
+                  height={800}
+                  className="h-full w-full object-cover"
+                />
+              </div>
+              <div className="flex flex-1 flex-col p-5">
+                <span className="text-xs font-medium text-primary">{post.category}</span>
+                <h3 className="mt-1.5 font-display text-base font-bold leading-snug text-foreground group-hover:text-primary transition-colors">
+                  {post.title}
+                </h3>
+                <p className="mt-2 text-sm text-muted-foreground line-clamp-2 flex-1">
+                  {post.description}
+                </p>
+                <div className="mt-4 flex items-center gap-2 text-xs text-muted-foreground">
+                  <Clock className="size-3.5" aria-hidden="true" />
+                  <span>{post.readTime}</span>
+                </div>
+              </div>
             </Link>
-          </div>
-          <div className="mt-12 grid gap-6 md:grid-cols-3">
-            {POSTS.slice(0, 3).map((post) => (
-              <Link
-                key={post.slug}
-                to="/blog/$slug"
-                params={{ slug: post.slug }}
-                className="group glass-card rounded-2xl overflow-hidden flex flex-col transition-all hover:-translate-y-1 hover:border-primary/30"
-              >
-                <div className="aspect-[16/10] overflow-hidden bg-secondary">
-                  <img
-                    src={post.image}
-                    alt={post.imageAlt}
-                    loading="lazy"
-                    decoding="async"
-                    width={1600}
-                    height={1000}
-                    className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
-                  />
-                </div>
-                <div className="flex flex-1 flex-col p-6">
-                  <span className="text-xs font-semibold uppercase tracking-wider text-primary">{post.category}</span>
-                  <h3 className="mt-2 font-display text-lg font-bold leading-snug group-hover:text-primary transition-colors">{post.title}</h3>
-                  <p className="mt-2 text-sm text-muted-foreground line-clamp-2 flex-1">{post.description}</p>
-                  <div className="mt-4 flex items-center gap-2 text-xs text-muted-foreground">
-                    <Clock className="size-3.5" aria-hidden="true" />
-                    <span>{post.readTime}</span>
-                  </div>
-                </div>
-              </Link>
-            ))}
-          </div>
+          ))}
         </div>
-      </section>
+      </div>
+    </section>
+  );
+}
 
-      {/* CTA */}
-      <section className="py-20 sm:py-24 border-t border-white/5">
-        <div className="container-page">
-          <div className="glass-card rounded-3xl overflow-hidden relative p-10 sm:p-16 text-center">
-            <div className="absolute inset-0 bg-gradient-to-br from-primary/20 via-transparent to-accent/10" aria-hidden="true" />
-            <div className="relative">
-              <Sparkles className="mx-auto size-8 text-accent" aria-hidden="true" />
-              <h2 className="mt-4 font-display text-3xl font-bold sm:text-5xl">
-                {SITE.ctaTitleStart} <span className="gradient-text">{SITE.ctaTitleHighlight}</span>
-              </h2>
-              <p className="mx-auto mt-4 max-w-xl text-muted-foreground">
-                {SITE.ctaDescription}
-              </p>
-              <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
-                <WhatsAppButton keyword={SITE.whatsappDefaultKeyword} label={SITE.ctaPrimaryLabel} variant="whatsapp" size="lg" />
-                <WhatsAppButton keyword={`Assinatura ${SITE.brandName}`} label={SITE.ctaSecondaryLabel} variant="primary" size="lg" />
-              </div>
-            </div>
+function CtaSection() {
+  return (
+    <section className="py-12 sm:py-16 border-t border-white/8">
+      <div className="container-page">
+        <div className="rounded-xl border border-white/10 bg-card p-8 sm:p-10 flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
+          <div className="max-w-xl">
+            <h2 className="font-display text-2xl font-bold text-foreground sm:text-3xl">
+              {SITE.ctaTitleStart} <span className="text-primary">{SITE.ctaTitleHighlight}</span>
+            </h2>
+            <p className="mt-2 text-sm sm:text-base text-muted-foreground">{SITE.ctaDescription}</p>
+          </div>
+          <div className="flex flex-col gap-3 sm:flex-row shrink-0">
+            <WhatsAppButton keyword={SITE.whatsappDefaultKeyword} label={SITE.ctaPrimaryLabel} variant="whatsapp" size="lg" />
+            <WhatsAppButton keyword={`Assinatura ${SITE.brandName}`} label={SITE.ctaSecondaryLabel} variant="secondary" size="lg" />
           </div>
         </div>
-      </section>
+      </div>
+    </section>
+  );
+}
 
-      {/* FAQ */}
-      <section className="py-20 sm:py-24 border-t border-white/5">
-        <div className="container-page">
-          <SectionHeading
-            eyebrow="Perguntas frequentes"
-            title={SITE.homeFaqTitle}
-          />
-          <div className="mt-14">
-            <FaqAccordion items={SITE.homeFaq} />
-            <p className="mt-8 text-center text-sm text-muted-foreground">
-              Não encontrou sua dúvida?{" "}
-              <Link to="/faq" className="text-primary hover:underline">Veja todas as perguntas</Link> ou{" "}
-              <Link to="/contato" className="text-primary hover:underline">fale conosco</Link>.
-            </p>
-          </div>
+function FaqSection() {
+  return (
+    <section className="py-16 sm:py-20 border-t border-white/8">
+      <div className="container-page">
+        <SectionHeading eyebrow="Dúvidas" title={SITE.homeFaqTitle} />
+        <div className="mt-10 max-w-3xl">
+          <FaqAccordion items={SITE.homeFaq} />
+          <p className="mt-6 text-sm text-muted-foreground">
+            Mais respostas na página de{" "}
+            <Link to="/faq" className="text-primary hover:underline">perguntas frequentes</Link> ou pelo{" "}
+            <Link to="/contato" className="text-primary hover:underline">atendimento</Link>.
+          </p>
         </div>
-      </section>
+      </div>
+    </section>
+  );
+}
+
+function Index() {
+  if (SITE.layoutVariant === "spotlight") {
+    return (
+      <>
+        <Hero />
+        <PlansSection />
+        <NicheSection />
+        <BenefitsSection />
+        <BlogSection />
+        <StepsSection />
+        <FaqSection />
+        <CtaSection />
+      </>
+    );
+  }
+
+  if (SITE.layoutVariant === "split") {
+    return (
+      <>
+        <Hero />
+        <NicheSection />
+        <PlansSection />
+        <BenefitsSection />
+        <StepsSection />
+        <BlogSection />
+        <FaqSection />
+        <CtaSection />
+      </>
+    );
+  }
+
+  return (
+    <>
+      <Hero />
+      <BenefitsSection />
+      <PlansSection />
+      <NicheSection />
+      <StepsSection />
+      <BlogSection />
+      <CtaSection />
+      <FaqSection />
     </>
   );
 }

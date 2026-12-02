@@ -1,5 +1,5 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
-import { Clock, ArrowLeft, CheckCircle2, List } from "lucide-react";
+import { Clock, ArrowLeft, Check, List } from "lucide-react";
 import { pageMeta, SITE_URL } from "@/lib/seo";
 import { Breadcrumb } from "@/components/Breadcrumb";
 import { FaqAccordion } from "@/components/FaqAccordion";
@@ -16,13 +16,13 @@ export const Route = createFileRoute("/blog/$slug")({
   head: ({ loaderData, params }) => {
     if (!loaderData) {
       return {
-        meta: [{ title: `Artigo não encontrado — ${SITE.brandName}` }, { name: "robots", content: "noindex" }],
+        meta: [{ title: `Artigo não encontrado | ${SITE.brandName}` }, { name: "robots", content: "noindex" }],
       };
     }
     const path = `/blog/${params.slug}`;
     return {
       ...pageMeta({
-        title: loaderData.seoTitle || `${loaderData.title} — Blog ${SITE.brandName}`,
+        title: loaderData.seoTitle || `${loaderData.title} | Blog ${SITE.brandName}`,
         description: loaderData.description,
         path,
         image: loaderData.image,
@@ -82,7 +82,7 @@ export const Route = createFileRoute("/blog/$slug")({
 function PostNotFound() {
   return (
     <div className="pt-24 container-page py-20 text-center">
-      <h1 className="font-display text-4xl font-bold">Artigo não encontrado</h1>
+      <h1 className="font-display text-3xl font-bold">Artigo não encontrado</h1>
       <p className="mt-3 text-muted-foreground">Continue explorando o blog de {SITE.brandName}.</p>
       <Link to="/blog" className="mt-6 inline-flex items-center gap-2 text-primary hover:underline">
         <ArrowLeft className="size-4" /> Voltar ao blog
@@ -97,7 +97,7 @@ function PostPage() {
 
   return (
     <article className="pt-24">
-      <div className="container-page py-8">
+      <div className="container-page py-6">
         <Breadcrumb
           items={[
             { label: "Início", to: "/" },
@@ -110,23 +110,23 @@ function PostPage() {
       <header className="container-page">
         <div className="mx-auto max-w-3xl">
           <span className="text-xs font-semibold uppercase tracking-wider text-primary">{post.category}</span>
-          <h1 className="mt-3 font-display text-3xl font-bold leading-tight sm:text-5xl">{post.title}</h1>
-          <p className="mt-4 text-lg text-muted-foreground leading-relaxed">{post.lead || post.description}</p>
-          <div className="mt-5 flex flex-wrap items-center gap-3 text-sm text-muted-foreground">
-            <span>{post.author}</span><span aria-hidden="true">•</span>
-            <span>{new Date(post.date).toLocaleDateString("pt-BR")}</span><span aria-hidden="true">•</span>
+          <h1 className="mt-2 font-display text-3xl font-bold leading-tight sm:text-4xl lg:text-5xl">{post.title}</h1>
+          <p className="mt-4 text-base sm:text-lg text-muted-foreground leading-relaxed">{post.lead || post.description}</p>
+          <div className="mt-5 flex flex-wrap items-center gap-3 text-xs sm:text-sm text-muted-foreground">
+            <span>{post.author}</span><span aria-hidden="true">·</span>
+            <span>{new Date(post.date).toLocaleDateString("pt-BR")}</span><span aria-hidden="true">·</span>
             <span className="flex items-center gap-1"><Clock className="size-3.5" aria-hidden="true" /> {post.readTime}</span>
           </div>
         </div>
       </header>
 
-      <figure className="container-page mt-10">
-        <div className="mx-auto max-w-4xl aspect-[16/9] overflow-hidden rounded-2xl border border-white/10">
+      <figure className="container-page mt-8">
+        <div className="mx-auto max-w-3xl aspect-[16/10] overflow-hidden rounded-xl border border-white/10">
           <img
             src={post.image}
             alt={post.imageAlt}
-            width={1600}
-            height={900}
+            width={1280}
+            height={800}
             decoding="async"
             fetchPriority="high"
             className="h-full w-full object-cover"
@@ -134,10 +134,10 @@ function PostPage() {
         </div>
       </figure>
 
-      <div className="container-page mt-10 pb-16">
+      <div className="container-page mt-8 pb-16">
         {post.sections.length > 1 && (
-          <nav aria-label="Índice do artigo" className="mx-auto max-w-3xl glass-card rounded-2xl p-6 mb-10">
-            <p className="flex items-center gap-2 font-display text-sm font-semibold uppercase tracking-wider text-primary">
+          <nav aria-label="Índice do artigo" className="mx-auto max-w-3xl rounded-xl border border-white/10 bg-card/70 p-5 mb-10">
+            <p className="flex items-center gap-2 font-display text-xs font-semibold uppercase tracking-wider text-primary">
               <List className="size-4" aria-hidden="true" /> Neste artigo
             </p>
             <ol className="mt-3 grid gap-2 sm:grid-cols-2 text-sm text-muted-foreground">
@@ -152,20 +152,20 @@ function PostPage() {
           </nav>
         )}
 
-        <div className="mx-auto max-w-3xl space-y-10">
+        <div className="mx-auto max-w-3xl space-y-9">
           {post.sections.map((sec) => (
             <section key={sec.id} id={sec.id} className="scroll-mt-24">
-              <h2 className="font-display text-2xl font-bold text-foreground sm:text-3xl">{sec.heading}</h2>
-              <div className="mt-4 space-y-4 text-base sm:text-lg text-muted-foreground leading-relaxed">
+              <h2 className="font-display text-xl font-bold text-foreground sm:text-2xl">{sec.heading}</h2>
+              <div className="mt-3 space-y-4 text-base text-muted-foreground leading-relaxed">
                 {sec.paragraphs.map((paragraph, i) => (
                   <p key={i}>{paragraph}</p>
                 ))}
               </div>
               {sec.bullets.length > 0 && (
-                <ul className="mt-5 space-y-2.5 rounded-2xl bg-white/[0.03] border border-white/10 p-5 text-base text-muted-foreground">
+                <ul className="mt-4 space-y-2 rounded-xl border border-white/10 bg-card/50 p-5 text-sm sm:text-base text-muted-foreground">
                   {sec.bullets.map((b, i) => (
                     <li key={i} className="flex items-start gap-2.5">
-                      <CheckCircle2 className="mt-1 size-4 shrink-0 text-primary" aria-hidden="true" />
+                      <Check className="mt-1 size-4 shrink-0 text-primary" aria-hidden="true" />
                       <span>{b}</span>
                     </li>
                   ))}
@@ -175,41 +175,40 @@ function PostPage() {
           ))}
         </div>
 
-        <div className="mx-auto mt-14 max-w-3xl glass-card rounded-2xl p-8 text-center relative overflow-hidden">
-          <div className="absolute inset-0 bg-gradient-to-br from-primary/20 to-accent/10" aria-hidden="true" />
-          <div className="relative">
-            <h2 className="font-display text-2xl font-bold sm:text-3xl">Pronto para testar {SITE.brandName}?</h2>
-            <p className="mt-2 text-muted-foreground">Teste grátis sem cartão, ativação em minutos pelo WhatsApp.</p>
-            <div className="mt-6 flex flex-col justify-center gap-3 sm:flex-row">
-              <WhatsAppButton keyword={`Teste ${SITE.brandName} via ${post.slug}`} label="Fazer Teste Grátis" variant="whatsapp" />
-              <WhatsAppButton keyword={`Assinatura ${SITE.brandName} via ${post.slug}`} label="Assinar Agora" variant="primary" />
-            </div>
+        <div className="mx-auto mt-12 max-w-3xl rounded-xl border border-white/10 bg-card p-7 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+          <div>
+            <h2 className="font-display text-xl font-bold">Quer testar {SITE.brandName} na prática?</h2>
+            <p className="mt-1 text-sm text-muted-foreground">5 horas grátis, sem cartão, com liberação pelo WhatsApp.</p>
+          </div>
+          <div className="flex flex-col gap-2.5 sm:flex-row shrink-0">
+            <WhatsAppButton keyword={`Teste ${SITE.brandName} via ${post.slug}`} label="Pedir Teste Grátis" variant="whatsapp" />
+            <WhatsAppButton keyword={`Assinatura ${SITE.brandName} via ${post.slug}`} label="Ver Planos" variant="secondary" />
           </div>
         </div>
 
         {post.faq.length > 0 && (
-          <div className="mx-auto mt-14 max-w-3xl">
-            <h2 className="font-display text-2xl font-bold sm:text-3xl">Perguntas frequentes sobre este tema</h2>
-            <div className="mt-6"><FaqAccordion items={post.faq} /></div>
+          <div className="mx-auto mt-12 max-w-3xl">
+            <h2 className="font-display text-xl font-bold sm:text-2xl">Perguntas frequentes</h2>
+            <div className="mt-5"><FaqAccordion items={post.faq} /></div>
           </div>
         )}
 
-        <div className="mx-auto mt-14 max-w-5xl">
-          <h2 className="font-display text-2xl font-bold sm:text-3xl">Continue lendo</h2>
-          <div className="mt-6 grid gap-6 md:grid-cols-3">
+        <div className="mx-auto mt-14 max-w-5xl border-t border-white/8 pt-10">
+          <h2 className="font-display text-xl font-bold sm:text-2xl">Continue lendo</h2>
+          <div className="mt-6 grid gap-5 md:grid-cols-3">
             {related.map((p) => (
               <Link
                 key={p.slug}
                 to="/blog/$slug"
                 params={{ slug: p.slug }}
-                className="group glass-card rounded-2xl overflow-hidden transition-all hover:-translate-y-1"
+                className="group rounded-xl border border-white/10 bg-card/70 overflow-hidden transition-colors hover:border-primary/40"
               >
                 <div className="aspect-[16/10] overflow-hidden">
-                  <img src={p.image} alt={p.imageAlt} loading="lazy" decoding="async" width={800} height={500} className="h-full w-full object-cover group-hover:scale-105 transition-transform" />
+                  <img src={p.image} alt={p.imageAlt} loading="lazy" decoding="async" width={800} height={500} className="h-full w-full object-cover" />
                 </div>
-                <div className="p-5">
-                  <span className="text-xs font-semibold uppercase tracking-wider text-primary">{p.category}</span>
-                  <h3 className="mt-1 font-display font-semibold group-hover:text-primary transition-colors">{p.title}</h3>
+                <div className="p-4">
+                  <span className="text-xs font-medium text-primary">{p.category}</span>
+                  <h3 className="mt-1 font-display text-sm sm:text-base font-semibold group-hover:text-primary transition-colors">{p.title}</h3>
                 </div>
               </Link>
             ))}

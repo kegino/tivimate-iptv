@@ -9,8 +9,8 @@ import { SITE } from "@/content/site";
 export const Route = createFileRoute("/planos")({
   head: () => ({
     ...pageMeta({
-      title: `Planos ${SITE.brandName} — Mensal R$35 ao Anual R$280`,
-      description: `Confira os planos ${SITE.brandName}: mensal R$35, trimestral R$90, semestral R$170 e anual R$280. ${SITE.tagline}`,
+      title: `Planos e Preços | ${SITE.brandName}`,
+      description: `Planos ${SITE.brandName}: mensal R$35, trimestral R$90, semestral R$170 e anual R$280. ${SITE.tagline}`,
       path: "/planos",
     }),
     scripts: [
@@ -51,25 +51,27 @@ export const Route = createFileRoute("/planos")({
 function PlanosPage() {
   return (
     <div className="pt-24">
-      <div className="container-page py-14">
+      <div className="container-page py-8">
         <Breadcrumb items={[{ label: "Início", to: "/" }, { label: "Planos" }]} />
       </div>
       <section className="container-page pb-20">
         <SectionHeading
           eyebrow={SITE.plansEyebrow}
-          title={<>Escolha o plano ideal <span className="gradient-text">e comece hoje</span></>}
+          title={<>Escolha o plano ideal <span className="text-primary">para seu uso</span></>}
           description={SITE.plansDescription}
         />
-        <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {SITE.plans.map((p) => <PlanCard key={p.id} plan={p} />)}
         </div>
 
-        <div className="mt-16 glass-card rounded-2xl p-8 sm:p-10 text-center">
-          <h2 className="font-display text-2xl font-bold sm:text-3xl">Quer testar antes de escolher seu plano?</h2>
-          <p className="mt-3 text-muted-foreground">Chame no WhatsApp, peça seu teste grátis e valide a qualidade no seu aparelho antes de pagar.</p>
-          <div className="mt-6 flex flex-col justify-center gap-3 sm:flex-row">
+        <div className="mt-14 rounded-xl border border-white/10 bg-card p-8 flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
+          <div>
+            <h2 className="font-display text-2xl font-bold">Prefere testar antes de escolher?</h2>
+            <p className="mt-1.5 text-sm text-muted-foreground">Peça 5 horas grátis pelo WhatsApp e avalie na sua tela antes de pagar.</p>
+          </div>
+          <div className="flex flex-col gap-3 sm:flex-row shrink-0">
             <WhatsAppButton keyword={`Teste ${SITE.brandName}`} label="Fazer Teste Grátis" variant="whatsapp" />
-            <WhatsAppButton keyword={`Planos ${SITE.brandName}`} label="Falar com atendente" variant="primary" />
+            <WhatsAppButton keyword={`Planos ${SITE.brandName}`} label="Falar no WhatsApp" variant="secondary" />
           </div>
         </div>
       </section>

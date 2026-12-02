@@ -1,4 +1,4 @@
-import { Check, Star } from "lucide-react";
+import { Check } from "lucide-react";
 import { WhatsAppButton } from "./WhatsAppButton";
 import { SITE } from "@/content/site";
 import type { PlanItem } from "@/content/types";
@@ -8,28 +8,33 @@ export function PlanCard({ plan }: { plan: PlanItem }) {
   return (
     <article
       className={cn(
-        "relative flex flex-col rounded-2xl p-6 sm:p-7 border transition-all duration-300 hover:-translate-y-1",
+        "relative flex flex-col rounded-xl p-6 border transition-colors",
         plan.featured
-          ? "bg-gradient-to-b from-primary/15 via-card to-card border-primary/40 shadow-glow"
-          : "glass-card border-white/10 hover:border-white/20",
+          ? "bg-card border-primary/60 ring-1 ring-primary/25"
+          : "bg-card/80 border-white/10 hover:border-white/20",
       )}
     >
-      {plan.badge && (
-        <span className="absolute -top-3 left-1/2 -translate-x-1/2 whitespace-nowrap inline-flex items-center gap-1 rounded-full bg-primary px-3 py-1 text-xs font-semibold text-primary-foreground shadow-glow">
-          <Star className="size-3 fill-current" aria-hidden="true" /> {plan.badge}
-        </span>
-      )}
-      <header className="text-center">
-        <h3 className="font-display text-2xl font-bold">{plan.name}</h3>
-        <div className="mt-4 flex items-baseline justify-center gap-1">
-          <span className="text-5xl font-bold tracking-tight text-foreground">{plan.price}</span>
+      <header className="flex items-start justify-between gap-2 pb-5 border-b border-white/8">
+        <div>
+          <h3 className="font-display text-lg font-bold text-foreground">{plan.name}</h3>
+          <p className="mt-0.5 text-xs text-muted-foreground">{plan.period}</p>
         </div>
-        <p className="mt-1 text-sm text-muted-foreground">{plan.period}</p>
-        {plan.note && <p className="mt-1 text-xs font-medium text-primary">{plan.note}</p>}
+        {plan.badge && (
+          <span className="rounded-md bg-primary/15 px-2.5 py-1 text-[11px] font-semibold text-primary">
+            {plan.badge}
+          </span>
+        )}
       </header>
 
-      <ul className="mt-6 space-y-2.5 text-sm flex-1">
-        {SITE.planFeatures.map((f) => (
+      <div className="pt-5">
+        <div className="flex items-baseline gap-1.5">
+          <span className="font-display text-4xl font-bold tracking-tight text-foreground">{plan.price}</span>
+        </div>
+        {plan.note && <p className="mt-1 text-xs text-muted-foreground">{plan.note}</p>}
+      </div>
+
+      <ul className="mt-5 space-y-2 text-sm flex-1">
+        {SITE.planFeatures.slice(0, 7).map((f) => (
           <li key={f} className="flex items-start gap-2">
             <Check className="mt-0.5 size-4 shrink-0 text-primary" aria-hidden="true" />
             <span className="text-muted-foreground">{f}</span>
@@ -37,15 +42,15 @@ export function PlanCard({ plan }: { plan: PlanItem }) {
         ))}
       </ul>
 
-      <div className="mt-7 flex flex-col gap-2">
+      <div className="mt-6 flex flex-col gap-2">
         <WhatsAppButton
           keyword={plan.keyword}
-          label="Assinar Agora"
-          variant={plan.featured ? "primary" : "whatsapp"}
+          label="Assinar plano"
+          variant={plan.featured ? "primary" : "secondary"}
         />
         <WhatsAppButton
           keyword={`Teste ${plan.name} ${SITE.brandName}`}
-          label="Fazer Teste Grátis"
+          label="Pedir teste grátis"
           variant="ghost"
           size="sm"
         />

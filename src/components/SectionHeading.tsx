@@ -4,7 +4,7 @@ export function SectionHeading({
   eyebrow,
   title,
   description,
-  center = true,
+  center = false,
 }: {
   eyebrow?: string;
   title: ReactNode;
@@ -14,13 +14,13 @@ export function SectionHeading({
   return (
     <div className={center ? "mx-auto max-w-2xl text-center" : "max-w-2xl"}>
       {eyebrow && (
-        <p className="text-xs font-semibold uppercase tracking-[0.2em] text-primary">{eyebrow}</p>
+        <p className="text-xs font-semibold uppercase tracking-widest text-primary">{eyebrow}</p>
       )}
-      <h2 className="mt-3 font-display text-3xl font-bold tracking-tight sm:text-4xl md:text-5xl">
+      <h2 className="mt-2 font-display text-2xl font-bold tracking-tight text-foreground sm:text-3xl md:text-4xl">
         {title}
       </h2>
       {description && (
-        <p className="mt-4 text-base text-muted-foreground sm:text-lg">{description}</p>
+        <p className="mt-3 text-base text-muted-foreground leading-relaxed">{description}</p>
       )}
     </div>
   );

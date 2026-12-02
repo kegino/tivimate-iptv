@@ -10,8 +10,8 @@ import { SITE } from "@/content/site";
 export const Route = createFileRoute("/contato")({
   head: () => ({
     ...pageMeta({
-      title: `Contato — ${SITE.brandName}`,
-      description: `Fale com a equipe ${SITE.brandName} no WhatsApp para teste grátis, planos, renovação e suporte técnico todos os dias.`,
+      title: `Contato | ${SITE.brandName}`,
+      description: `Fale com o atendimento ${SITE.brandName} no WhatsApp para teste grátis, planos, renovação e suporte técnico.`,
       path: "/contato",
     }),
     scripts: [
@@ -42,36 +42,35 @@ export const Route = createFileRoute("/contato")({
 function ContatoPage() {
   return (
     <div className="pt-24">
-      <div className="container-page py-14">
+      <div className="container-page py-8">
         <Breadcrumb items={[{ label: "Início", to: "/" }, { label: "Contato" }]} />
       </div>
       <section className="container-page pb-20">
         <SectionHeading
-          eyebrow="Contato"
-          title={<>Fale com a equipe <span className="gradient-text">{SITE.brandName}</span></>}
-          description="Canal único de atendimento humano no WhatsApp, todos os dias. Escolha o assunto abaixo para iniciar seu atendimento."
+          eyebrow="Atendimento"
+          title={<>Fale com a equipe <span className="text-primary">{SITE.brandName}</span></>}
+          description="Atendimento direto pelo WhatsApp todos os dias. Escolha o assunto abaixo para iniciar."
         />
 
-        <div className="mt-14 grid gap-5 md:grid-cols-3">
+        <div className="mt-10 grid gap-5 md:grid-cols-3">
           {[
-            { icon: MessageCircle, t: "Assinatura e Teste", d: "Quer contratar ou experimentar antes? Peça seu teste grátis pelo WhatsApp.", k: SITE.whatsappDefaultKeyword },
-            { icon: Clock, t: "Renovação", d: "Próximo do vencimento? Renove sem cair fora e mantenha seus favoritos.", k: `Renovação ${SITE.brandName}` },
-            { icon: Shield, t: "Suporte Técnico", d: "Precisa configurar um app ou ajustar sua conexão? Ajudamos passo a passo.", k: `Suporte ${SITE.brandName}` },
+            { icon: MessageCircle, t: "Assinatura e Teste", d: "Peça seu teste grátis de 5 horas ou contrate um plano pelo WhatsApp.", k: SITE.whatsappDefaultKeyword },
+            { icon: Clock, t: "Renovação", d: "Renove sua assinatura sem perder seus favoritos e configurações.", k: `Renovação ${SITE.brandName}` },
+            { icon: Shield, t: "Suporte Técnico", d: "Ajuda para instalar o player, configurar Xtream Codes ou ajustar sua conexão.", k: `Suporte ${SITE.brandName}` },
           ].map(({ icon: Icon, t, d, k }) => (
-            <article key={t} className="glass-card rounded-2xl p-7 flex flex-col">
-              <div className="grid size-11 place-items-center rounded-xl bg-primary/15 text-primary">
+            <article key={t} className="rounded-xl border border-white/10 bg-card/70 p-6 flex flex-col">
+              <div className="flex items-center gap-2.5 text-primary">
                 <Icon className="size-5" aria-hidden="true" />
+                <h2 className="font-display text-lg font-semibold text-foreground">{t}</h2>
               </div>
-              <h2 className="mt-4 font-display text-lg font-semibold">{t}</h2>
-              <p className="mt-2 text-sm text-muted-foreground flex-1">{d}</p>
+              <p className="mt-2.5 text-sm text-muted-foreground flex-1 leading-relaxed">{d}</p>
               <div className="mt-5"><WhatsAppButton keyword={k} label="Abrir WhatsApp" variant="whatsapp" size="sm" /></div>
             </article>
           ))}
         </div>
 
-        <div className="mt-14 glass-card rounded-2xl p-10 text-center">
-          <p className="text-sm text-muted-foreground">Atendimento humano · Todos os dias</p>
-          <p className="mt-2 font-display text-2xl font-bold">WhatsApp: {WHATSAPP_FORMATTED}</p>
+        <div className="mt-10 rounded-xl border border-white/10 bg-card p-6 text-sm text-muted-foreground">
+          WhatsApp oficial de atendimento: <strong className="text-foreground">{WHATSAPP_FORMATTED}</strong>
         </div>
       </section>
     </div>
