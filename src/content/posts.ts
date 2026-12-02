@@ -1,19 +1,18 @@
-import imgSemTravar from "@/assets/blog/iptv-sem-travar.webp";
-import imgComoEscolher from "@/assets/blog/como-escolher.webp";
-import imgSmartTv from "@/assets/blog/smart-tv.webp";
-import imgFutebol from "@/assets/blog/futebol.webp";
-import imgGuiaIptv from "@/assets/blog/guia-iptv.webp";
-import imgAppsIptv from "@/assets/blog/apps-iptv.webp";
-import imgIptv4k from "@/assets/blog/iptv-4k.webp";
-import imgIptvAndroid from "@/assets/blog/iptv-android.webp";
-import imgIptvLegal from "@/assets/blog/iptv-legal.webp";
-import imgIptvVsStreaming from "@/assets/blog/iptv-vs-streaming.webp";
-import imgPagamentoSeguro from "@/assets/blog/pagamento-seguro.webp";
+import imgPost0 from "@/assets/blog/tivimate-como-configurar-lista-iptv.webp";
+import imgPost1 from "@/assets/blog/tivimate-epg-como-ativar.webp";
+import imgPost2 from "@/assets/blog/tivimate-erros-comuns.webp";
+import imgPost3 from "@/assets/blog/tivimate-multiplas-listas.webp";
+import imgPost4 from "@/assets/blog/tivimate-na-smart-tv.webp";
+import imgPost5 from "@/assets/blog/tivimate-na-tv-box.webp";
+import imgPost6 from "@/assets/blog/tivimate-no-celular.webp";
+import imgPost7 from "@/assets/blog/tivimate-no-fire-tv-stick.webp";
+import imgPost8 from "@/assets/blog/tivimate-premium-vale-a-pena.webp";
+import imgPost9 from "@/assets/blog/tivimate-travando-como-resolver.webp";
 import type { BlogPost } from "./types";
 
 export const POSTS: BlogPost[] = [
 {
-  "image": imgAppsIptv,
+  "image": imgPost0,
   "slug": "tivimate-como-configurar-lista-iptv",
   "title": "TiviMate: como configurar a lista IPTV",
   "seoTitle": "TiviMate: como configurar a lista IPTV | Blog TiviMate IPTV",
@@ -82,7 +81,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgAppsIptv,
+  "image": imgPost1,
   "slug": "tivimate-epg-como-ativar",
   "title": "EPG no TiviMate: como ativar o guia de programação",
   "seoTitle": "EPG no TiviMate: como ativar o guia de programação | Blog TiviMate IPTV",
@@ -175,7 +174,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgAppsIptv,
+  "image": imgPost2,
   "slug": "tivimate-erros-comuns",
   "title": "TiviMate: erros comuns e como resolver",
   "seoTitle": "TiviMate: erros comuns e como resolver | Blog TiviMate IPTV",
@@ -267,7 +266,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgAppsIptv,
+  "image": imgPost3,
   "slug": "tivimate-multiplas-listas",
   "title": "Múltiplas listas no TiviMate: como adicionar e alternar",
   "seoTitle": "Múltiplas listas no TiviMate: como adicionar e alternar | Blog TiviMate IPTV",
@@ -347,7 +346,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgSmartTv,
+  "image": imgPost4,
   "slug": "tivimate-na-smart-tv",
   "title": "TiviMate na Smart TV: como instalar e configurar",
   "seoTitle": "TiviMate na Smart TV: como instalar e configurar | Blog TiviMate IPTV",
@@ -426,7 +425,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgSmartTv,
+  "image": imgPost5,
   "slug": "tivimate-na-tv-box",
   "title": "TiviMate na TV Box: configuração ideal",
   "seoTitle": "TiviMate na TV Box: configuração ideal | Blog TiviMate IPTV",
@@ -518,7 +517,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgIptvAndroid,
+  "image": imgPost6,
   "slug": "tivimate-no-celular",
   "title": "TiviMate no celular: dá para usar?",
   "seoTitle": "TiviMate no celular: dá para usar? | Blog TiviMate IPTV",
@@ -597,7 +596,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgSmartTv,
+  "image": imgPost7,
   "slug": "tivimate-no-fire-tv-stick",
   "title": "TiviMate no Fire TV Stick: instalação e configuração",
   "seoTitle": "TiviMate no Fire TV Stick: instalação e configuração | Blog TiviMate IPTV",
@@ -676,7 +675,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgAppsIptv,
+  "image": imgPost8,
   "slug": "tivimate-premium-vale-a-pena",
   "title": "TiviMate Premium vale a pena? Análise honesta",
   "seoTitle": "TiviMate Premium vale a pena? Análise honesta | Blog TiviMate IPTV",
@@ -745,7 +744,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgAppsIptv,
+  "image": imgPost9,
   "slug": "tivimate-travando-como-resolver",
   "title": "TiviMate travando? Como resolver",
   "seoTitle": "TiviMate travando? Como resolver | Blog TiviMate IPTV",
