@@ -8,7 +8,7 @@ export const SITE: SiteConfig = {
   "shortName": "TiviMateIPTV",
   "tagline": "Lista IPTV otimizada para TiviMate Player com EPG, multi-listas e 4K",
   "homeTitle": "TiviMate IPTV: Lista Otimizada com EPG e 4K para TiviMate",
-  "homeDescription": "Configure sua lista IPTV no TiviMate IPTV Player com Xtream Codes, guia EPG completo, multi-view e 4K sem travar. Ideal para Android TV, Fire TV Stick e TV Box. Teste grátis.",
+  "homeDescription": "TiviMate IPTV com Xtream Codes, guia EPG completo, multi-view e canais em 4K para Android TV, Fire TV Stick e TV Box. Teste grátis de 5h no WhatsApp.",
   "themeColor": "#16090e",
   "layoutVariant": "spotlight",
   "whatsappPhone": "5562982658713",
