@@ -72,7 +72,18 @@ const orgSchema = {
   "@type": "Organization",
   name: SITE.brandName,
   url: SITE.siteUrl,
+  description: SITE.homeDescription,
   logo: `${SITE.siteUrl}/favicon-512.png`,
+  areaServed: { "@type": "Country", name: "Brazil" },
+  knowsAbout: [
+    "IPTV",
+    "Streaming 4K H265",
+    "Smart TV",
+    "TV Box Android",
+    "XCIPTV Player",
+    "TiviMate",
+    SITE.brandName,
+  ],
   sameAs: [] as string[],
   contactPoint: [{
     "@type": "ContactPoint",
@@ -87,8 +98,10 @@ const siteSchema = {
   "@context": "https://schema.org",
   "@type": "WebSite",
   name: SITE.brandName,
+  description: SITE.tagline,
   url: SITE.siteUrl,
   inLanguage: "pt-BR",
+  publisher: { "@type": "Organization", name: SITE.brandName, url: SITE.siteUrl },
   potentialAction: {
     "@type": "SearchAction",
     target: `${SITE.siteUrl}/blog?q={search_term_string}`,
@@ -115,6 +128,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "apple-touch-icon", href: "/apple-touch-icon.png" },
       { rel: "manifest", href: "/site.webmanifest" },
       { rel: "alternate", type: "application/rss+xml", title: `${SITE.brandName} — Blog`, href: "/rss.xml" },
+      { rel: "alternate", type: "text/plain", title: `${SITE.brandName} — LLMs Context`, href: "/llms.txt" },
     ],
     scripts: [
       { type: "application/ld+json", children: JSON.stringify(orgSchema) },

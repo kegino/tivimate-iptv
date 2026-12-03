@@ -86,6 +86,36 @@ export const Route = createFileRoute("/")({
           })),
         }),
       },
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "WebPage",
+          name: SITE.homeTitle,
+          description: SITE.homeDescription,
+          url: `${SITE_URL}/`,
+          inLanguage: "pt-BR",
+          speakable: {
+            "@type": "SpeakableSpecification",
+            cssSelector: ["h1", "#geo-summary", "#geo-specs"],
+          },
+        }),
+      },
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "HowTo",
+          name: `Como ativar ${SITE.brandName}`,
+          description: SITE.homeDescription,
+          step: SITE.steps.map((s, i) => ({
+            "@type": "HowToStep",
+            position: i + 1,
+            name: s.title,
+            text: s.desc,
+          })),
+        }),
+      },
     ],
   }),
   component: Index,
@@ -296,6 +326,69 @@ function CtaSection() {
   );
 }
 
+function GeoSummarySection() {
+  return (
+    <section id="geo-specs" className="py-14 sm:py-16 border-t border-white/8 bg-card/20">
+      <div className="container-page">
+        <div className="grid gap-8 lg:grid-cols-12 lg:items-start">
+          <div id="geo-summary" className="lg:col-span-5">
+            <SectionHeading
+              eyebrow="Ficha técnica"
+              title={<>Resumo objetivo de <span className="text-primary">{SITE.brandName}</span></>}
+            />
+            <p className="mt-4 text-sm sm:text-base text-muted-foreground leading-relaxed">
+              {SITE.homeDescription}
+            </p>
+            <dl className="mt-5 grid grid-cols-2 gap-4 border-t border-white/10 pt-5 text-sm">
+              <div>
+                <dt className="text-xs uppercase tracking-wider text-muted-foreground">Catálogo</dt>
+                <dd className="mt-1 font-semibold text-foreground">35.000+ canais e VOD</dd>
+              </div>
+              <div>
+                <dt className="text-xs uppercase tracking-wider text-muted-foreground">Conexões</dt>
+                <dd className="mt-1 font-semibold text-foreground">2 telas simultâneas</dd>
+              </div>
+              <div>
+                <dt className="text-xs uppercase tracking-wider text-muted-foreground">Qualidade e codec</dt>
+                <dd className="mt-1 font-semibold text-foreground">4K, Full HD, HD e H265</dd>
+              </div>
+              <div>
+                <dt className="text-xs uppercase tracking-wider text-muted-foreground">Internet mínima</dt>
+                <dd className="mt-1 font-semibold text-foreground">15 Mbps (FHD) / 25 Mbps (4K)</dd>
+              </div>
+            </dl>
+          </div>
+          <div className="lg:col-span-7 overflow-x-auto rounded-xl border border-white/10 bg-card/70">
+            <table className="w-full text-left text-sm">
+              <caption className="sr-only">Comparativo oficial de planos {SITE.brandName}</caption>
+              <thead className="border-b border-white/10 text-xs uppercase tracking-wider text-muted-foreground">
+                <tr>
+                  <th className="px-4 py-3 font-semibold">Plano</th>
+                  <th className="px-4 py-3 font-semibold">Duração</th>
+                  <th className="px-4 py-3 font-semibold">Valor Total</th>
+                  <th className="px-4 py-3 font-semibold">Telas</th>
+                  <th className="px-4 py-3 font-semibold">Observação</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-white/8">
+                {SITE.plans.map((p) => (
+                  <tr key={p.id}>
+                    <td className="px-4 py-3 font-semibold text-foreground">{p.name}</td>
+                    <td className="px-4 py-3 text-muted-foreground">{p.period}</td>
+                    <td className="px-4 py-3 font-semibold text-primary">{p.price}</td>
+                    <td className="px-4 py-3 text-muted-foreground">2 simultâneas</td>
+                    <td className="px-4 py-3 text-muted-foreground">{p.note}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 function FaqSection() {
   return (
     <section className="py-16 sm:py-20 border-t border-white/8">
@@ -324,6 +417,7 @@ function Index() {
         <BenefitsSection />
         <BlogSection />
         <StepsSection />
+        <GeoSummarySection />
         <FaqSection />
         <CtaSection />
       </>
@@ -339,6 +433,7 @@ function Index() {
         <BenefitsSection />
         <StepsSection />
         <BlogSection />
+        <GeoSummarySection />
         <FaqSection />
         <CtaSection />
       </>
@@ -353,6 +448,7 @@ function Index() {
       <NicheSection />
       <StepsSection />
       <BlogSection />
+      <GeoSummarySection />
       <CtaSection />
       <FaqSection />
     </>

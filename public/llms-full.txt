@@ -1,0 +1,133 @@
+# TiviMate IPTV
+
+> Lista IPTV otimizada para TiviMate Player com EPG, multi-listas e 4K. TiviMate IPTV com Xtream Codes, guia EPG completo, multi-view e canais em 4K para Android TV, Fire TV Stick e TV Box. Teste grátis de 5h no WhatsApp.
+
+## Visão Geral e Fatos Verificáveis
+- **Site oficial:** https://tivimateiptv.site/
+- **Marca:** TiviMate IPTV
+- **País / Idioma:** Brasil (pt-BR)
+- **Catálogo:** 35.000+ canais ao vivo, filmes, séries, esportes e programação infantil
+- **Qualidade e codecs:** 4K, Full HD, HD, SD e H265 (HEVC)
+- **Conexões simultâneas:** 2 telas inclusas por assinatura
+- **Internet recomendada:** 5 Mbps (SD), 10 Mbps (HD), 15 Mbps (Full HD), 25+ Mbps (4K H265)
+- **Aplicativos compatíveis:** XCIPTV Player, IPTV Smarters Pro, TiviMate, SmartOne, DuplexPlay, VLC (M3U / Xtream Codes / HLS)
+- **Teste grátis:** Sim, sem cartão de crédito e sem cobrança automática
+- **Atendimento humano:** WhatsApp +55 62 98265-8713
+
+## Páginas Principais
+- [Página Inicial](https://tivimateiptv.site/): TiviMate IPTV: Lista Otimizada com EPG e 4K para TiviMate
+- [Planos e Preços](https://tivimateiptv.site/planos): Mensal (R$35), Trimestral (R$90), Semestral (R$170) e Anual (R$280) com 2 telas.
+- [Teste Grátis](https://tivimateiptv.site/teste): Teste por 5 horas grátis a fluidez do TiviMate com EPG completo e canais em 4K sem informar cartão.
+- [Como Funciona](https://tivimateiptv.site/como-funciona): Passo a passo de instalação e ativação em minutos.
+- [Benefícios](https://tivimateiptv.site/beneficios): Estabilidade H265, grade EPG, VOD atualizado e suporte no WhatsApp.
+- [Perguntas Frequentes (FAQ)](https://tivimateiptv.site/faq): Respostas diretas sobre compatibilidade, internet e pagamento.
+- [Blog e Tutoriais](https://tivimateiptv.site/blog): Guias práticos de configuração por dispositivo.
+- [Como instalar o TiviMate: guia passo a passo](https://tivimateiptv.site/como-instalar-tivimate): Como instalar o TiviMate na TV Box, no Fire TV Stick e na Android TV: passo a passo para baixar, configurar a lista IPTV e ativar o guia EPG.
+- [TiviMate vs Smarters: qual player escolher?](https://tivimateiptv.site/tivimate-vs-smarters): TiviMate vs Smarters: compare interface, guia EPG, aparelhos compatíveis e facilidade de uso para escolher o melhor player IPTV para você.
+
+## Comparativo de Planos (BRL)
+| Plano | Duração | Preço Total | Equivalente/mês | Telas |
+| --- | --- | --- | --- | --- |
+| Mensal | 1 mês de acesso | R$35 | Sem fidelidade | 2 simultâneas |
+| Trimestral | 3 meses de acesso | R$90 | Equivale a R$30,00/mês | 2 simultâneas |
+| Semestral | 6 meses de acesso | R$170 | Equivale a R$28,33/mês | 2 simultâneas |
+| Anual | 12 meses de acesso | R$280 | Equivale a R$23,33/mês | 2 simultâneas |
+
+## Perguntas Frequentes (Respostas Diretas)
+- **O aplicativo TiviMate já vem com canais?** Não. O TiviMate é apenas o player (reprodutor). Você precisa adicionar uma lista IPTV via Xtream Codes ou M3U, exatamente o acesso que fornecemos.
+- **Funciona na versão gratuita do TiviMate?** Sim! Os canais ao vivo e o guia EPG funcionam já na versão gratuita (1 playlist). Para VOD, múltiplas listas e Multi-View é necessário o TiviMate Premium no app.
+- **Em quais aparelhos o TiviMate funciona?** Em Android TV, Google TV (TCL, Sony, Philips, Chromecast), TV Box Android, Nvidia Shield e Amazon Fire TV Stick.
+- **O EPG (guia de programação) funciona com a lista de vocês?** Sim! Ao logar via Xtream Codes no TiviMate, a programação dos canais é carregada automaticamente.
+- **Posso usar o recurso Multi-View do TiviMate?** Sim! Como nossos planos incluem 2 telas simultâneas, usuários com TiviMate Premium conseguem assistir 2 canais ao mesmo tempo na tela.
+- **Como faço o teste grátis no TiviMate?** Chame no WhatsApp, peça o teste de 5 horas sem cartão e insira os dados em Adicionar Playlist > Xtream Codes.
+
+## Guias e Artigos do Blog
+- [TiviMate: como configurar a lista IPTV](https://tivimateiptv.site/blog/tivimate-como-configurar-lista-iptv): Como configurar a lista IPTV no TiviMate: adicionar os dados de acesso, carregar o EPG e organizar favoritos na TV Box e no Fire TV Stick.
+- [EPG no TiviMate: como ativar o guia de programação](https://tivimateiptv.site/blog/tivimate-epg-como-ativar): EPG no TiviMate: como ativar e corrigir o guia de programação para ver o que está passando em cada canal.
+- [TiviMate: erros comuns e como resolver](https://tivimateiptv.site/blog/tivimate-erros-comuns): TiviMate com erro? Veja os erros mais comuns — lista que não carrega, tela preta, travamento — e como resolver cada um.
+- [Múltiplas listas no TiviMate: como adicionar e alternar](https://tivimateiptv.site/blog/tivimate-multiplas-listas): Múltiplas listas no TiviMate: como adicionar mais de uma lista IPTV, alternar entre elas e organizar favoritos por lista.
+- [TiviMate na Smart TV: como instalar e configurar](https://tivimateiptv.site/blog/tivimate-na-smart-tv): TiviMate na Smart TV: como instalar o app na Samsung, LG e outras marcas, configurar a lista IPTV e o que fazer se o app não aparecer na loja.
+- [TiviMate na TV Box: configuração ideal](https://tivimateiptv.site/blog/tivimate-na-tv-box): TiviMate na TV Box: como instalar, configurar e deixar o player rápido no aparelho mais usado para IPTV.
+- [TiviMate no celular: dá para usar?](https://tivimateiptv.site/blog/tivimate-no-celular): TiviMate no celular: dá para usar no Android e no iPhone? Veja como instalar, configurar a lista e avaliar o teste no celular antes de ir para a TV.
+- [TiviMate no Fire TV Stick: instalação e configuração](https://tivimateiptv.site/blog/tivimate-no-fire-tv-stick): TiviMate no Fire TV Stick: como instalar o app, adicionar a lista IPTV com os dados do teste e deixar o player rápido no aparelho da Amazon.
+- [TiviMate Premium vale a pena? Análise honesta](https://tivimateiptv.site/blog/tivimate-premium-vale-a-pena): TiviMate Premium vale a pena? Entenda a diferença entre a versão gratuita e a premium do TiviMate antes de pagar pelo app.
+- [TiviMate travando? Como resolver](https://tivimateiptv.site/blog/tivimate-travando-como-resolver): TiviMate travando? Veja o que verificar em ordem: internet, Wi-Fi, aparelho, horário de pico — e quando o problema é o serviço e não a sua rede.
+
+## Contexto Completo
+
+## Diferenciais Técnicos
+- **Interface de TV por assinatura:** Grade EPG horizontal limpa, prévia ao vivo no canto e troca de canal instantânea pelo controle.
+- **Login Xtream Codes nativo:** Adicione servidor, usuário e senha direto no TiviMate sem precisar digitar URLs gigantes.
+- **Suporte a Multi-View e AFR:** Com 2 conexões simultâneas nos nossos planos, acompanhe duas partidas na mesma tela do TiviMate Premium.
+- **Canais 4K + VOD organizados:** Categorias limpas no Brasil, esportes ao vivo, filmes, séries e conteúdo infantil.
+- **Streams H265 de baixa latência:** Roteamento dedicado reduz atraso em transmissões ao vivo e mantém bitrate estável.
+- **Configuração guiada:** Ajudamos a adicionar a playlist, atualizar o EPG e configurar buffer ideal no TiviMate.
+
+## Passo a Passo de Ativação
+01. **Instale o TiviMate no dispositivo:** Disponível na Google Play Store (Android TV/TV Box) ou via Downloader no Fire Stick.
+02. **Escolha Adicionar Playlist > Xtream Codes:** É o método mais rápido e que já importa automaticamente o guia EPG.
+03. **Solicite o teste de 5h no WhatsApp:** Enviamos as credenciais exatas prontas para inserir no TiviMate.
+04. **Aguarde a importação dos canais e EPG:** Em menos de 30 segundos o TiviMate organiza os grupos e a programação.
+05. **Ajuste buffer e favoritos:** Marque canais preferidos e ajuste o tamanho do buffer se sua rede oscilar.
+06. **Ative seu plano após o teste:** Planos com 2 telas simultâneas a partir de R$35/mês via Pix ou cartão.
+
+## Resumos Detalhados dos Artigos
+### TiviMate: como configurar a lista IPTV (https://tivimateiptv.site/blog/tivimate-como-configurar-lista-iptv)
+Configurar a lista no TiviMate é o passo que transforma o app vazio na sua TV completa. Este guia mostra onde digitar cada dado, como carregar o guia de programação e como organizar os favoritos.
+- Este guia sobre tivimate funciona com TiviMate IPTV? Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por TiviMate IPTV, e você pode validar antes com 5 horas de teste grátis.
+- Qual o ponto principal sobre Antes de começar: tenha os dados em mãos? Você vai precisar de três informações, enviadas no WhatsApp após a ativação: usuário, senha e endereço do servidor. Deixe a mensagem aberta no celular para copiar sem erro.
+- Posso testar grátis antes de assinar TiviMate IPTV? Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 5 horas sem cartão e sem compromisso.
+
+### EPG no TiviMate: como ativar o guia de programação (https://tivimateiptv.site/blog/tivimate-epg-como-ativar)
+O guia de programação é o coração do TiviMate — e quando ele não aparece, a experiência perde metade da graça. Veja como ativar e corrigir o EPG.
+- Este guia sobre epg no tivimate funciona com TiviMate IPTV? Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por TiviMate IPTV, e você pode validar antes com 5 horas de teste grátis.
+- Qual o ponto principal sobre O que é o EPG e de onde ele vem? EPG é a sigla para o guia eletrônico de programação: a grade que mostra o que está passando agora em cada canal, o horário de início e fim e o que vem a seguir. No TiviMate, o EPG não é um recurso à parte: ele vem junto com a lista IPTV, como parte dos dados e...
+- Posso testar grátis antes de assinar TiviMate IPTV? Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 5 horas sem cartão e sem compromisso.
+
+### TiviMate: erros comuns e como resolver (https://tivimateiptv.site/blog/tivimate-erros-comuns)
+A maioria dos problemas do TiviMate tem solução em minutos — e quase sempre está nos dados digitados, na internet ou na versão do app. Veja os erros mais comuns e como resolver cada um.
+- Este guia sobre tivimate funciona com TiviMate IPTV? Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por TiviMate IPTV, e você pode validar antes com 5 horas de teste grátis.
+- Qual o ponto principal sobre Lista não carrega: o que conferir primeiro? Quando a lista não carrega, confira primeiro os dados digitados: usuário, senha e endereço do servidor, caractere por caractere, com atenção a maiúsculas, minúsculas e espaços extras ao colar. É a causa mais comum — e a mais rápida de resolver.
+- Posso testar grátis antes de assinar TiviMate IPTV? Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 5 horas sem cartão e sem compromisso.
+
+### Múltiplas listas no TiviMate: como adicionar e alternar (https://tivimateiptv.site/blog/tivimate-multiplas-listas)
+O TiviMate permite adicionar mais de uma lista IPTV no mesmo app — útil para quem tem mais de uma assinatura ou quer separar listas por perfil. Veja como adicionar, alternar e organizar.
+- Este guia sobre múltiplas listas no tivimate funciona com TiviMate IPTV? Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por TiviMate IPTV, e você pode validar antes com 5 horas de teste grátis.
+- Qual o ponto principal sobre Por que usar mais de uma lista? Mais de uma lista faz sentido em alguns casos: duas assinaturas diferentes na mesma casa, uma lista principal e uma de reserva, ou listas separadas por perfil — a sua e a das crianças, por exemplo. Em vez de trocar de app, você alterna de lista dentro do TiviM...
+- Posso testar grátis antes de assinar TiviMate IPTV? Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 5 horas sem cartão e sem compromisso.
+
+### TiviMate na Smart TV: como instalar e configurar (https://tivimateiptv.site/blog/tivimate-na-smart-tv)
+Dá para usar o TiviMate direto na Smart TV — sem TV Box — quando o app está na loja da TV. Veja como instalar por marca, configurar a lista e o que fazer quando o app não aparece.
+- Este guia sobre tivimate na smart tv funciona com TiviMate IPTV? Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por TiviMate IPTV, e você pode validar antes com 5 horas de teste grátis.
+- Qual o ponto principal sobre Samsung, LG e Android TV: onde instalar? Em TVs com Android TV ou Google TV, abra a Play Store, busque por TiviMate e instale — o processo é o mesmo da TV Box. Em Samsung e LG, a disponibilidade varia por modelo e ano: busque pelo nome exato na loja da TV e confira se o app aparece. Se aparecer, inst...
+- Posso testar grátis antes de assinar TiviMate IPTV? Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 5 horas sem cartão e sem compromisso.
+
+### TiviMate na TV Box: configuração ideal (https://tivimateiptv.site/blog/tivimate-na-tv-box)
+A TV Box é o aparelho onde o TiviMate mais brilha — tela grande, controle remoto na mão e desempenho sobrando. Veja a configuração ideal para ela.
+- Este guia sobre tivimate na tv box funciona com TiviMate IPTV? Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por TiviMate IPTV, e você pode validar antes com 5 horas de teste grátis.
+- Qual o ponto principal sobre Qual TV Box funciona melhor com o TiviMate? O TiviMate funciona melhor em TV Box com Android TV e acesso à Play Store, com memória suficiente para rodar o app sem fechar sozinho. Confirme no WhatsApp a disponibilidade para o seu aparelho ou modelo. Na prática, qualquer TV Box atual com Android TV roda o...
+- Posso testar grátis antes de assinar TiviMate IPTV? Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 5 horas sem cartão e sem compromisso.
+
+### TiviMate no celular: dá para usar? (https://tivimateiptv.site/blog/tivimate-no-celular)
+O TiviMate nasceu para TV — mas dá para testar no celular? Sim, com algumas diferenças. Veja como instalar no Android e no iPhone, configurar a lista e avaliar o teste na tela pequena.
+- Este guia sobre tivimate no celular funciona com TiviMate IPTV? Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por TiviMate IPTV, e você pode validar antes com 5 horas de teste grátis.
+- Qual o ponto principal sobre Android e iPhone: onde instalar? No Android, o TiviMate está na Play Store — busque pelo nome, instale e pronto. No iPhone, a disponibilidade é mais limitada: o TiviMate é um app de Android TV, e a versão para iOS pode não estar disponível na App Store. Confira a disponibilidade na App Store...
+- Posso testar grátis antes de assinar TiviMate IPTV? Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 5 horas sem cartão e sem compromisso.
+
+### TiviMate no Fire TV Stick: instalação e configuração (https://tivimateiptv.site/blog/tivimate-no-fire-tv-stick)
+O Fire TV Stick é um dos aparelhos mais usados com o TiviMate: barato, portátil e com controle remoto próprio. Veja como instalar o app, configurar a lista e testar o TiviMate nele.
+- Este guia sobre tivimate no fire tv stick funciona com TiviMate IPTV? Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por TiviMate IPTV, e você pode validar antes com 5 horas de teste grátis.
+- Qual o ponto principal sobre Instalando o TiviMate no Fire TV Stick? No Fire TV Stick, abra a loja de aplicativos da Amazon, busque por TiviMate e instale. Se o app não aparecer na busca, confira o modelo do seu Fire Stick e a região da sua conta — a disponibilidade varia. Confirme no WhatsApp a disponibilidade para o seu apare...
+- Posso testar grátis antes de assinar TiviMate IPTV? Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 5 horas sem cartão e sem compromisso.
+
+### TiviMate Premium vale a pena? Análise honesta (https://tivimateiptv.site/blog/tivimate-premium-vale-a-pena)
+O TiviMate tem versão gratuita e versão premium — e a dúvida é se vale pagar pelo app. A resposta curta: depende de quantas listas você usa e de quais recursos fazem falta no seu dia a dia.
+- Este guia sobre tivimate premium vale a pena? análise honesta funciona com TiviMate IPTV? Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por TiviMate IPTV, e você pode validar antes com 5 horas de teste grátis.
+- Qual o ponto principal sobre O que a versão gratuita já faz? A versão gratuita do TiviMate já permite adicionar uma lista, assistir aos canais e navegar pelo guia de programação. Para muita gente, isso basta.
+- Posso testar grátis antes de assinar TiviMate IPTV? Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 5 horas sem cartão e sem compromisso.
+
+### TiviMate travando? Como resolver (https://tivimateiptv.site/blog/tivimate-travando-como-resolver)
+Travamento no TiviMate não é veredito: na maioria das vezes, o problema está na internet, no Wi-Fi ou no aparelho. Este guia mostra o que verificar, em ordem, antes de desistir.
+- Este guia sobre tivimate travando? como resolver funciona com TiviMate IPTV? Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por TiviMate IPTV, e você pode validar antes com 5 horas de teste grátis.
+- Qual o ponto principal sobre Primeiro: é o TiviMate ou é a sua internet?? Antes de culpar o app, teste a sua internet: abra outro aplicativo de vídeo no mesmo aparelho. Se ele também travar, o problema é a rede. Reinicie o roteador, aproxime o aparelho dele ou use cabo de rede, e teste de novo. O passo a passo dos erros mais comuns...
+- Posso testar grátis antes de assinar TiviMate IPTV? Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 5 horas sem cartão e sem compromisso.

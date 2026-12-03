@@ -36,6 +36,9 @@ export const Route = createFileRoute("/blog/$slug")({
             "@type": "BlogPosting",
             headline: loaderData.title,
             description: loaderData.description,
+            inLanguage: "pt-BR",
+            articleSection: loaderData.category,
+            keywords: [loaderData.category, SITE.brandName, "IPTV", "Streaming 4K"],
             image: loaderData.image.startsWith("http") ? loaderData.image : `${SITE_URL}${loaderData.image}`,
             datePublished: loaderData.date,
             dateModified: loaderData.date,
@@ -46,6 +49,10 @@ export const Route = createFileRoute("/blog/$slug")({
               logo: { "@type": "ImageObject", url: `${SITE_URL}/favicon-512.png` },
             },
             mainEntityOfPage: `${SITE_URL}${path}`,
+            speakable: {
+              "@type": "SpeakableSpecification",
+              cssSelector: ["h1", "#geo-tldr"],
+            },
           }),
         },
         {
@@ -135,6 +142,20 @@ function PostPage() {
       </figure>
 
       <div className="container-page mt-8 pb-16">
+        <aside id="geo-tldr" aria-label="Resumo rápido" className="mx-auto max-w-3xl rounded-xl border border-primary/25 bg-card/80 p-5 mb-8">
+          <p className="font-display text-xs font-semibold uppercase tracking-wider text-primary">
+            Resposta rápida
+          </p>
+          <p className="mt-2 text-sm sm:text-base text-foreground leading-relaxed">
+            {post.description}
+          </p>
+          {post.faq[0] && (
+            <p className="mt-3 border-t border-white/10 pt-3 text-xs sm:text-sm text-muted-foreground leading-relaxed">
+              <strong className="text-foreground">{post.faq[0].q}</strong> {post.faq[0].a}
+            </p>
+          )}
+        </aside>
+
         {post.sections.length > 1 && (
           <nav aria-label="Índice do artigo" className="mx-auto max-w-3xl rounded-xl border border-white/10 bg-card/70 p-5 mb-10">
             <p className="flex items-center gap-2 font-display text-xs font-semibold uppercase tracking-wider text-primary">
