@@ -1,6 +1,6 @@
 # TiviMate IPTV
 
-> Lista IPTV otimizada para TiviMate Player com EPG, multi-listas e 4K. TiviMate IPTV com Xtream Codes, guia EPG completo, multi-view e canais em 4K para Android TV, Fire TV Stick e TV Box. Teste grátis de 5h no WhatsApp.
+> Lista IPTV otimizada para TiviMate Player com EPG, multi-listas e 4K. TiviMate IPTV com Xtream Codes, guia EPG completo, multi-view e canais em 4K para Android TV, Fire TV Stick e TV Box. Teste grátis de 4h no WhatsApp.
 
 ## Visão Geral e Fatos Verificáveis
 - **Site oficial:** https://tivimateiptv.site/
@@ -17,7 +17,7 @@
 ## Páginas Principais
 - [Página Inicial](https://tivimateiptv.site/): TiviMate IPTV: Lista Otimizada com EPG e 4K para TiviMate
 - [Planos e Preços](https://tivimateiptv.site/planos): Mensal (R$35), Trimestral (R$90), Semestral (R$170) e Anual (R$280) com 2 telas.
-- [Teste Grátis](https://tivimateiptv.site/teste): Teste por 5 horas grátis a fluidez do TiviMate com EPG completo e canais em 4K sem informar cartão.
+- [Teste Grátis](https://tivimateiptv.site/teste): Teste por 4 horas grátis a fluidez do TiviMate com EPG completo e canais em 4K sem informar cartão.
 - [Como Funciona](https://tivimateiptv.site/como-funciona): Passo a passo de instalação e ativação em minutos.
 - [Benefícios](https://tivimateiptv.site/beneficios): Estabilidade H265, grade EPG, VOD atualizado e suporte no WhatsApp.
 - [Perguntas Frequentes (FAQ)](https://tivimateiptv.site/faq): Respostas diretas sobre compatibilidade, internet e pagamento.
@@ -39,7 +39,7 @@
 - **Em quais aparelhos o TiviMate funciona?** Em Android TV, Google TV (TCL, Sony, Philips, Chromecast), TV Box Android, Nvidia Shield e Amazon Fire TV Stick.
 - **O EPG (guia de programação) funciona com a lista de vocês?** Sim! Ao logar via Xtream Codes no TiviMate, a programação dos canais é carregada automaticamente.
 - **Posso usar o recurso Multi-View do TiviMate?** Sim! Como nossos planos incluem 2 telas simultâneas, usuários com TiviMate Premium conseguem assistir 2 canais ao mesmo tempo na tela.
-- **Como faço o teste grátis no TiviMate?** Chame no WhatsApp, peça o teste de 5 horas sem cartão e insira os dados em Adicionar Playlist > Xtream Codes.
+- **Como faço o teste grátis no TiviMate?** Chame no WhatsApp, peça o teste de 4 horas sem cartão e insira os dados em Adicionar Playlist > Xtream Codes.
 
 ## Guias e Artigos do Blog
 - [TiviMate: como configurar a lista IPTV](https://tivimateiptv.site/blog/tivimate-como-configurar-lista-iptv): Como configurar a lista IPTV no TiviMate: adicionar os dados de acesso, carregar o EPG e organizar favoritos na TV Box e no Fire TV Stick.

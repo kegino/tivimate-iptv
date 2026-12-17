@@ -4,6 +4,7 @@ import { pageMeta } from "@/lib/seo";
 import { SectionHeading } from "@/components/SectionHeading";
 import { Breadcrumb } from "@/components/Breadcrumb";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
+import { CHECKOUT_URL } from "@/lib/whatsapp";
 import { SITE } from "@/content/site";
 
 export const Route = createFileRoute("/teste")({
@@ -40,7 +41,7 @@ function TestePage() {
             </ul>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <WhatsAppButton keyword={SITE.whatsappDefaultKeyword} label="Solicitar Teste Grátis" variant="whatsapp" size="lg" />
-              <WhatsAppButton keyword={`Assinatura ${SITE.brandName}`} label="Assinar Agora" variant="secondary" size="lg" />
+              <WhatsAppButton href={CHECKOUT_URL} keyword={`Assinatura ${SITE.brandName}`} label="Assinar Agora" variant="secondary" size="lg" />
             </div>
           </div>
 

@@ -199,7 +199,7 @@ function PostPage() {
         <div className="mx-auto mt-12 max-w-3xl rounded-xl border border-white/10 bg-card p-7 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
           <div>
             <h2 className="font-display text-xl font-bold">Quer testar {SITE.brandName} na prática?</h2>
-            <p className="mt-1 text-sm text-muted-foreground">5 horas grátis, sem cartão, com liberação pelo WhatsApp.</p>
+            <p className="mt-1 text-sm text-muted-foreground">4 horas grátis, sem cartão, com liberação pelo WhatsApp.</p>
           </div>
           <div className="flex flex-col gap-2.5 sm:flex-row shrink-0">
             <WhatsAppButton keyword={`Teste ${SITE.brandName} via ${post.slug}`} label="Pedir Teste Grátis" variant="whatsapp" />

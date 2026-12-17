@@ -1,5 +1,6 @@
 import { Check } from "lucide-react";
 import { WhatsAppButton } from "./WhatsAppButton";
+import { CHECKOUT_URL } from "@/lib/whatsapp";
 import { SITE } from "@/content/site";
 import type { PlanItem } from "@/content/types";
 import { cn } from "@/lib/utils";
@@ -44,6 +45,7 @@ export function PlanCard({ plan }: { plan: PlanItem }) {
 
       <div className="mt-6 flex flex-col gap-2">
         <WhatsAppButton
+          href={CHECKOUT_URL}
           keyword={plan.keyword}
           label="Assinar plano"
           variant={plan.featured ? "primary" : "secondary"}

@@ -8,7 +8,7 @@ export const SITE: SiteConfig = {
   "shortName": "TiviMateIPTV",
   "tagline": "Lista IPTV otimizada para TiviMate Player com EPG, multi-listas e 4K",
   "homeTitle": "TiviMate IPTV: Lista Otimizada com EPG e 4K para TiviMate",
-  "homeDescription": "TiviMate IPTV com Xtream Codes, guia EPG completo, multi-view e canais em 4K para Android TV, Fire TV Stick e TV Box. Teste grátis de 5h no WhatsApp.",
+  "homeDescription": "TiviMate IPTV com Xtream Codes, guia EPG completo, multi-view e canais em 4K para Android TV, Fire TV Stick e TV Box. Teste grátis de 4h no WhatsApp.",
   "themeColor": "#16090e",
   "layoutVariant": "spotlight",
   "whatsappPhone": "5562982658713",
@@ -18,7 +18,7 @@ export const SITE: SiteConfig = {
   "heroTitleStart": "TiviMate IPTV com",
   "heroTitleHighlight": "EPG completo e 4K",
   "heroTitleEnd": "no melhor player de TV",
-  "heroLead": "Extraia tudo do TiviMate IPTV Player: guia de programação em tempo real, zapping instantâneo, modo Multi-View e login direto via Xtream Codes. Teste grátis de 5 horas pelo WhatsApp.",
+  "heroLead": "Extraia tudo do TiviMate IPTV Player: guia de programação em tempo real, zapping instantâneo, modo Multi-View e login direto via Xtream Codes. Teste grátis de 4 horas pelo WhatsApp.",
   "heroPrimaryCta": "Testar no TiviMate Grátis",
   "heroSecondaryCta": "Assinar Lista TiviMate",
   "heroAlt": "Cinema 4K e guia de canais TiviMate IPTV em Android TV",
@@ -40,7 +40,7 @@ export const SITE: SiteConfig = {
     },
     {
       "label": "Teste",
-      "value": "5h Grátis",
+      "value": "4h Grátis",
       "detail": "Sem cartão pelo WhatsApp"
     }
   ],
@@ -109,7 +109,7 @@ export const SITE: SiteConfig = {
   ],
   "plansEyebrow": "Planos para TiviMate",
   "plansTitle": "Assine a lista para seu TiviMate",
-  "plansDescription": "Teste 5 horas grátis no seu TiviMate antes de escolher entre Mensal, Trimestral, Semestral ou Anual.",
+  "plansDescription": "Teste 4 horas grátis no seu TiviMate antes de escolher entre Mensal, Trimestral, Semestral ou Anual.",
   "planFeatures": [
     "35.000+ Canais ao vivo",
     "Filmes e Séries atualizados",
@@ -172,7 +172,7 @@ export const SITE: SiteConfig = {
     {
       "n": "02",
       "title": "Peça seu teste no WhatsApp",
-      "desc": "Receba em minutos o endereço do servidor, usuário e senha gratuitos por 5 horas."
+      "desc": "Receba em minutos o endereço do servidor, usuário e senha gratuitos por 4 horas."
     },
     {
       "n": "03",
@@ -193,7 +193,7 @@ export const SITE: SiteConfig = {
     },
     {
       "n": "03",
-      "title": "Solicite o teste de 5h no WhatsApp",
+      "title": "Solicite o teste de 4h no WhatsApp",
       "desc": "Enviamos as credenciais exatas prontas para inserir no TiviMate."
     },
     {
@@ -214,7 +214,7 @@ export const SITE: SiteConfig = {
   ],
   "ctaTitleStart": "Deixe seu TiviMate com",
   "ctaTitleHighlight": "EPG e 4K sem travar",
-  "ctaDescription": "Peça seu login Xtream de teste grátis por 5 horas no WhatsApp e teste agora no TiviMate.",
+  "ctaDescription": "Peça seu login Xtream de teste grátis por 4 horas no WhatsApp e teste agora no TiviMate.",
   "ctaPrimaryLabel": "Pedir Teste TiviMate",
   "ctaSecondaryLabel": "Ver Planos",
   "homeFaqTitle": "Perguntas frequentes sobre TiviMate IPTV",
@@ -241,7 +241,7 @@ export const SITE: SiteConfig = {
     },
     {
       "q": "Como faço o teste grátis no TiviMate?",
-      "a": "Chame no WhatsApp, peça o teste de 5 horas sem cartão e insira os dados em Adicionar Playlist > Xtream Codes."
+      "a": "Chame no WhatsApp, peça o teste de 4 horas sem cartão e insira os dados em Adicionar Playlist > Xtream Codes."
     }
   ],
   "extraFaq": [
@@ -262,14 +262,14 @@ export const SITE: SiteConfig = {
       "a": "Mensal R$35, Trimestral R$90, Semestral R$170 e Anual R$280."
     }
   ],
-  "testeEyebrow": "Teste TiviMate 5 Horas",
+  "testeEyebrow": "Teste TiviMate 4 Horas",
   "testeTitleStart": "Login Xtream Codes para",
   "testeTitleHighlight": "TiviMate IPTV Player",
-  "testeDescription": "Teste por 5 horas grátis a fluidez do TiviMate com EPG completo e canais em 4K sem informar cartão.",
+  "testeDescription": "Teste por 4 horas grátis a fluidez do TiviMate com EPG completo e canais em 4K sem informar cartão.",
   "testeIncludes": [
     "Credenciais Xtream Codes compatíveis com TiviMate Free e Premium",
     "Guia de programação (EPG) sincronizado automaticamente",
-    "5 horas grátis sem cartão de crédito",
+    "4 horas grátis sem cartão de crédito",
     "35.000+ canais ao vivo, filmes, séries e esportes em 4K",
     "2 telas simultâneas (compatível com Multi-View)",
     "Suporte de configuração via WhatsApp"
@@ -277,7 +277,7 @@ export const SITE: SiteConfig = {
   "testeSteps": [
     "Abra o TiviMate e vá em Adicionar Playlist > Xtream Codes.",
     "Peça no WhatsApp seu servidor, usuário e senha gratuitos.",
-    "Valide canais, EPG e 4K por 5 horas na sua TV."
+    "Valide canais, EPG e 4K por 4 horas na sua TV."
   ],
   "footerSummary": "TiviMate IPTV fornece acesso IPTV compatível com TiviMate Player via Xtream Codes, com EPG completo, 35.000+ canais em 4K, 2 telas e suporte humano.",
   "legalNotice": "TiviMate é um player independente desenvolvido para Android TV. Não somos afiliados ao desenvolvedor do app; fornecemos suporte de compatibilidade e acesso.",

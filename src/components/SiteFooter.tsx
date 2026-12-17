@@ -27,7 +27,7 @@ export function SiteFooter() {
             <li><Link to="/planos" className="hover:text-foreground">Planos e Preços</Link></li>
             <li><Link to="/beneficios" className="hover:text-foreground">Recursos</Link></li>
             <li><Link to="/como-funciona" className="hover:text-foreground">Como Funciona</Link></li>
-            <li><Link to="/teste" className="hover:text-foreground">Teste Grátis 5h</Link></li>
+            <li><Link to="/teste" className="hover:text-foreground">Teste Grátis 4h</Link></li>
             <li><Link to="/blog" className="hover:text-foreground">Blog</Link></li>
             <li><Link to="/faq" className="hover:text-foreground">Dúvidas (FAQ)</Link></li>
             {SITE.extraPages.map((ep) => (

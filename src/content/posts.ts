@@ -68,7 +68,7 @@ export const POSTS: BlogPost[] = [
   "faq": [
     {
       "q": "Este guia sobre tivimate funciona com TiviMate IPTV?",
-      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por TiviMate IPTV, e você pode validar antes com 5 horas de teste grátis."
+      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por TiviMate IPTV, e você pode validar antes com 4 horas de teste grátis."
     },
     {
       "q": "Qual o ponto principal sobre Antes de começar: tenha os dados em mãos?",
@@ -76,7 +76,7 @@ export const POSTS: BlogPost[] = [
     },
     {
       "q": "Posso testar grátis antes de assinar TiviMate IPTV?",
-      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 5 horas sem cartão e sem compromisso."
+      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 4 horas sem cartão e sem compromisso."
     }
   ]
 },
@@ -161,7 +161,7 @@ export const POSTS: BlogPost[] = [
   "faq": [
     {
       "q": "Este guia sobre epg no tivimate funciona com TiviMate IPTV?",
-      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por TiviMate IPTV, e você pode validar antes com 5 horas de teste grátis."
+      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por TiviMate IPTV, e você pode validar antes com 4 horas de teste grátis."
     },
     {
       "q": "Qual o ponto principal sobre O que é o EPG e de onde ele vem?",
@@ -169,7 +169,7 @@ export const POSTS: BlogPost[] = [
     },
     {
       "q": "Posso testar grátis antes de assinar TiviMate IPTV?",
-      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 5 horas sem cartão e sem compromisso."
+      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 4 horas sem cartão e sem compromisso."
     }
   ]
 },
@@ -253,7 +253,7 @@ export const POSTS: BlogPost[] = [
   "faq": [
     {
       "q": "Este guia sobre tivimate funciona com TiviMate IPTV?",
-      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por TiviMate IPTV, e você pode validar antes com 5 horas de teste grátis."
+      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por TiviMate IPTV, e você pode validar antes com 4 horas de teste grátis."
     },
     {
       "q": "Qual o ponto principal sobre Lista não carrega: o que conferir primeiro?",
@@ -261,7 +261,7 @@ export const POSTS: BlogPost[] = [
     },
     {
       "q": "Posso testar grátis antes de assinar TiviMate IPTV?",
-      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 5 horas sem cartão e sem compromisso."
+      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 4 horas sem cartão e sem compromisso."
     }
   ]
 },
@@ -333,7 +333,7 @@ export const POSTS: BlogPost[] = [
   "faq": [
     {
       "q": "Este guia sobre múltiplas listas no tivimate funciona com TiviMate IPTV?",
-      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por TiviMate IPTV, e você pode validar antes com 5 horas de teste grátis."
+      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por TiviMate IPTV, e você pode validar antes com 4 horas de teste grátis."
     },
     {
       "q": "Qual o ponto principal sobre Por que usar mais de uma lista?",
@@ -341,7 +341,7 @@ export const POSTS: BlogPost[] = [
     },
     {
       "q": "Posso testar grátis antes de assinar TiviMate IPTV?",
-      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 5 horas sem cartão e sem compromisso."
+      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 4 horas sem cartão e sem compromisso."
     }
   ]
 },
@@ -412,7 +412,7 @@ export const POSTS: BlogPost[] = [
   "faq": [
     {
       "q": "Este guia sobre tivimate na smart tv funciona com TiviMate IPTV?",
-      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por TiviMate IPTV, e você pode validar antes com 5 horas de teste grátis."
+      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por TiviMate IPTV, e você pode validar antes com 4 horas de teste grátis."
     },
     {
       "q": "Qual o ponto principal sobre Samsung, LG e Android TV: onde instalar?",
@@ -420,7 +420,7 @@ export const POSTS: BlogPost[] = [
     },
     {
       "q": "Posso testar grátis antes de assinar TiviMate IPTV?",
-      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 5 horas sem cartão e sem compromisso."
+      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 4 horas sem cartão e sem compromisso."
     }
   ]
 },
@@ -504,7 +504,7 @@ export const POSTS: BlogPost[] = [
   "faq": [
     {
       "q": "Este guia sobre tivimate na tv box funciona com TiviMate IPTV?",
-      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por TiviMate IPTV, e você pode validar antes com 5 horas de teste grátis."
+      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por TiviMate IPTV, e você pode validar antes com 4 horas de teste grátis."
     },
     {
       "q": "Qual o ponto principal sobre Qual TV Box funciona melhor com o TiviMate?",
@@ -512,7 +512,7 @@ export const POSTS: BlogPost[] = [
     },
     {
       "q": "Posso testar grátis antes de assinar TiviMate IPTV?",
-      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 5 horas sem cartão e sem compromisso."
+      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 4 horas sem cartão e sem compromisso."
     }
   ]
 },
@@ -583,7 +583,7 @@ export const POSTS: BlogPost[] = [
   "faq": [
     {
       "q": "Este guia sobre tivimate no celular funciona com TiviMate IPTV?",
-      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por TiviMate IPTV, e você pode validar antes com 5 horas de teste grátis."
+      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por TiviMate IPTV, e você pode validar antes com 4 horas de teste grátis."
     },
     {
       "q": "Qual o ponto principal sobre Android e iPhone: onde instalar?",
@@ -591,7 +591,7 @@ export const POSTS: BlogPost[] = [
     },
     {
       "q": "Posso testar grátis antes de assinar TiviMate IPTV?",
-      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 5 horas sem cartão e sem compromisso."
+      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 4 horas sem cartão e sem compromisso."
     }
   ]
 },
@@ -662,7 +662,7 @@ export const POSTS: BlogPost[] = [
   "faq": [
     {
       "q": "Este guia sobre tivimate no fire tv stick funciona com TiviMate IPTV?",
-      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por TiviMate IPTV, e você pode validar antes com 5 horas de teste grátis."
+      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por TiviMate IPTV, e você pode validar antes com 4 horas de teste grátis."
     },
     {
       "q": "Qual o ponto principal sobre Instalando o TiviMate no Fire TV Stick?",
@@ -670,7 +670,7 @@ export const POSTS: BlogPost[] = [
     },
     {
       "q": "Posso testar grátis antes de assinar TiviMate IPTV?",
-      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 5 horas sem cartão e sem compromisso."
+      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 4 horas sem cartão e sem compromisso."
     }
   ]
 },
@@ -731,7 +731,7 @@ export const POSTS: BlogPost[] = [
   "faq": [
     {
       "q": "Este guia sobre tivimate premium vale a pena? análise honesta funciona com TiviMate IPTV?",
-      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por TiviMate IPTV, e você pode validar antes com 5 horas de teste grátis."
+      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por TiviMate IPTV, e você pode validar antes com 4 horas de teste grátis."
     },
     {
       "q": "Qual o ponto principal sobre O que a versão gratuita já faz?",
@@ -739,7 +739,7 @@ export const POSTS: BlogPost[] = [
     },
     {
       "q": "Posso testar grátis antes de assinar TiviMate IPTV?",
-      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 5 horas sem cartão e sem compromisso."
+      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 4 horas sem cartão e sem compromisso."
     }
   ]
 },
@@ -818,7 +818,7 @@ export const POSTS: BlogPost[] = [
   "faq": [
     {
       "q": "Este guia sobre tivimate travando? como resolver funciona com TiviMate IPTV?",
-      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por TiviMate IPTV, e você pode validar antes com 5 horas de teste grátis."
+      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por TiviMate IPTV, e você pode validar antes com 4 horas de teste grátis."
     },
     {
       "q": "Qual o ponto principal sobre Primeiro: é o TiviMate ou é a sua internet??",
@@ -826,7 +826,7 @@ export const POSTS: BlogPost[] = [
     },
     {
       "q": "Posso testar grátis antes de assinar TiviMate IPTV?",
-      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 5 horas sem cartão e sem compromisso."
+      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 4 horas sem cartão e sem compromisso."
     }
   ]
 },

@@ -67,7 +67,7 @@ function PlanosPage() {
         <div className="mt-14 rounded-xl border border-white/10 bg-card p-8 flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
           <div>
             <h2 className="font-display text-2xl font-bold">Prefere testar antes de escolher?</h2>
-            <p className="mt-1.5 text-sm text-muted-foreground">Peça 5 horas grátis pelo WhatsApp e avalie na sua tela antes de pagar.</p>
+            <p className="mt-1.5 text-sm text-muted-foreground">Peça 4 horas grátis pelo WhatsApp e avalie na sua tela antes de pagar.</p>
           </div>
           <div className="flex flex-col gap-3 sm:flex-row shrink-0">
             <WhatsAppButton keyword={`Teste ${SITE.brandName}`} label="Fazer Teste Grátis" variant="whatsapp" />

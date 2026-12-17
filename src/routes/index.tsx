@@ -18,8 +18,8 @@ export const Route = createFileRoute("/")({
       title: SITE.homeTitle,
       description: SITE.homeDescription,
       path: "/",
-      image: "/og-image.webp",
-    }),
+      image: "/og-image.webp"
+        }),
     links: [
       { rel: "canonical", href: canonicalUrl("/") },
       { rel: "preload", as: "image", href: heroBg, fetchpriority: "high" } as any,
@@ -35,12 +35,6 @@ export const Route = createFileRoute("/")({
           brand: { "@type": "Brand", name: SITE.brandName },
           description: SITE.homeDescription,
           image: `${SITE_URL}/og-image.webp`,
-          aggregateRating: {
-            "@type": "AggregateRating",
-            ratingValue: "4.9",
-            bestRating: "5",
-            reviewCount: SITE.reviewCount,
-          },
           offers: {
             "@type": "AggregateOffer",
             priceCurrency: "BRL",
@@ -55,11 +49,11 @@ export const Route = createFileRoute("/")({
               price: p.price.replace(/[^\d]/g, ""),
               priceCurrency: "BRL",
               url: `${SITE_URL}/planos`,
-              availability: "https://schema.org/InStock",
-            })),
-          },
-        }),
-      },
+              availability: "https://schema.org/InStock"
+        }))
+        }
+        })
+        },
       {
         type: "application/ld+json",
         children: JSON.stringify({
@@ -68,10 +62,10 @@ export const Route = createFileRoute("/")({
           mainEntity: SITE.homeFaq.map((f) => ({
             "@type": "Question",
             name: f.q,
-            acceptedAnswer: { "@type": "Answer", text: f.a },
-          })),
-        }),
-      },
+            acceptedAnswer: { "@type": "Answer", text: f.a }
+        }))
+        })
+        },
       {
         type: "application/ld+json",
         children: JSON.stringify({
@@ -82,10 +76,10 @@ export const Route = createFileRoute("/")({
             "@type": "ListItem",
             position: i + 1,
             url: `${SITE_URL}/blog/${p.slug}`,
-            name: p.title,
-          })),
-        }),
-      },
+            name: p.title
+        }))
+        })
+        },
       {
         type: "application/ld+json",
         children: JSON.stringify({
@@ -97,10 +91,10 @@ export const Route = createFileRoute("/")({
           inLanguage: "pt-BR",
           speakable: {
             "@type": "SpeakableSpecification",
-            cssSelector: ["h1", "#geo-summary", "#geo-specs"],
-          },
-        }),
-      },
+            cssSelector: ["h1", "#geo-summary", "#geo-specs"]
+        }
+        })
+        },
       {
         type: "application/ld+json",
         children: JSON.stringify({
@@ -112,14 +106,14 @@ export const Route = createFileRoute("/")({
             "@type": "HowToStep",
             position: i + 1,
             name: s.title,
-            text: s.desc,
-          })),
+            text: s.desc
+        }))
+        })
+        },
+    ]
         }),
-      },
-    ],
-  }),
-  component: Index,
-});
+  component: Index
+        });
 
 function BenefitsSection() {
   const isSplit = SITE.layoutVariant === "split";

@@ -54,7 +54,7 @@ function ContatoPage() {
 
         <div className="mt-10 grid gap-5 md:grid-cols-3">
           {[
-            { icon: MessageCircle, t: "Assinatura e Teste", d: "Peça seu teste grátis de 5 horas ou contrate um plano pelo WhatsApp.", k: SITE.whatsappDefaultKeyword },
+            { icon: MessageCircle, t: "Assinatura e Teste", d: "Peça seu teste grátis de 4 horas ou contrate um plano pelo WhatsApp.", k: SITE.whatsappDefaultKeyword },
             { icon: Clock, t: "Renovação", d: "Renove sua assinatura sem perder seus favoritos e configurações.", k: `Renovação ${SITE.brandName}` },
             { icon: Shield, t: "Suporte Técnico", d: "Ajuda para instalar o player, configurar Xtream Codes ou ajustar sua conexão.", k: `Suporte ${SITE.brandName}` },
           ].map(({ icon: Icon, t, d, k }) => (
