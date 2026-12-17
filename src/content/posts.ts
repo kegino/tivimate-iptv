@@ -227,7 +227,7 @@ export const POSTS: BlogPost[] = [
       "heading": "Quando chamar o suporte no WhatsApp",
       "paragraphs": [
         "Chame o suporte quando já tiver testado os passos acima: dados conferidos, internet testada, app reiniciado e atualizado. Informe o aparelho, a versão do app, o que já testou e desde quando o problema acontece — quanto mais completa a mensagem, mais rápida a resposta.",
-        "Se o teste aprovar depois do ajuste, os planos são Mensal R$35, Trimestral R$90, Semestral R$170 ou Anual R$280, em Planos. E a qualidade da resposta do suporte durante o teste também faz parte da avaliação."
+        "Se o teste aprovar depois do ajuste, os planos são Mensal R$35, Trimestral R$100, Semestral R$170 ou Anual R$300, em Planos. E a qualidade da resposta do suporte durante o teste também faz parte da avaliação."
       ],
       "bullets": []
     },
@@ -557,7 +557,7 @@ export const POSTS: BlogPost[] = [
       "id": "para-tv",
       "heading": "Do celular para a TV: o teste que vale",
       "paragraphs": [
-        "O celular é o atalho: instala em minutos e avalia tudo o que importa. Mas o TiviMate brilha mesmo na tela grande — então, aprovou no celular, confirme na TV Box, no Fire Stick ou na Smart TV com os mesmos dados, como explicado em TiviMate na TV Box e TiviMate no Fire TV Stick. Se aprovar, os planos são Mensal R$35, Trimestral R$90, Semestral R$170 ou Anual R$280, em Planos."
+        "O celular é o atalho: instala em minutos e avalia tudo o que importa. Mas o TiviMate brilha mesmo na tela grande — então, aprovou no celular, confirme na TV Box, no Fire Stick ou na Smart TV com os mesmos dados, como explicado em TiviMate na TV Box e TiviMate no Fire TV Stick. Se aprovar, os planos são Mensal R$35, Trimestral R$100, Semestral R$170 ou Anual R$300, em Planos."
       ],
       "bullets": []
     },
@@ -654,7 +654,7 @@ export const POSTS: BlogPost[] = [
       "id": "conclusao",
       "heading": "Conclusão",
       "paragraphs": [
-        "Fire Stick e TiviMate combinam: instalação pela loja da Amazon, lista configurada com os dados do teste e avaliação nos seus canais, no seu horário. Se aprovar, escolha um plano — Mensal R$35, Trimestral R$90, Semestral R$170 ou Anual R$280 — em Planos."
+        "Fire Stick e TiviMate combinam: instalação pela loja da Amazon, lista configurada com os dados do teste e avaliação nos seus canais, no seu horário. Se aprovar, escolha um plano — Mensal R$35, Trimestral R$100, Semestral R$170 ou Anual R$300 — em Planos."
       ],
       "bullets": []
     }
@@ -792,7 +792,7 @@ export const POSTS: BlogPost[] = [
       "id": "suporte",
       "heading": "Quando chamar o suporte no WhatsApp",
       "paragraphs": [
-        "Se já testou internet, Wi-Fi, aparelho e dois horários e o problema continua, fale no WhatsApp durante o teste: informe o aparelho, o app, o que já testou e desde quando trava. A qualidade da resposta também faz parte da avaliação. Se o teste aprovar depois do ajuste, os planos são Mensal R$35, Trimestral R$90, Semestral R$170 ou Anual R$280, em Planos."
+        "Se já testou internet, Wi-Fi, aparelho e dois horários e o problema continua, fale no WhatsApp durante o teste: informe o aparelho, o app, o que já testou e desde quando trava. A qualidade da resposta também faz parte da avaliação. Se o teste aprovar depois do ajuste, os planos são Mensal R$35, Trimestral R$100, Semestral R$170 ou Anual R$300, em Planos."
       ],
       "bullets": []
     },

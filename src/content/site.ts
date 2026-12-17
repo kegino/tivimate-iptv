@@ -135,7 +135,7 @@ export const SITE: SiteConfig = {
     {
       "id": "trimestral",
       "name": "Trimestral",
-      "price": "R$90",
+      "price": "R$100",
       "period": "3 meses de acesso",
       "note": "Equivale a R$30,00/mês",
       "keyword": "Plano Trimestral TiviMate IPTV",
@@ -153,9 +153,9 @@ export const SITE: SiteConfig = {
     {
       "id": "anual",
       "name": "Anual",
-      "price": "R$280",
+      "price": "R$300",
       "period": "12 meses de acesso",
-      "note": "Equivale a R$23,33/mês",
+      "note": "Equivale a R$25,00/mês",
       "keyword": "Plano Anual TiviMate IPTV",
       "featured": true,
       "badge": "Favorito TiviMate"
@@ -259,7 +259,7 @@ export const SITE: SiteConfig = {
     },
     {
       "q": "Quais planos existem depois do teste?",
-      "a": "Mensal R$35, Trimestral R$90, Semestral R$170 e Anual R$280."
+      "a": "Mensal R$35, Trimestral R$100, Semestral R$170 e Anual R$300."
     }
   ],
   "testeEyebrow": "Teste TiviMate 4 Horas",

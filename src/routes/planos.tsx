@@ -10,7 +10,7 @@ export const Route = createFileRoute("/planos")({
   head: () => ({
     ...pageMeta({
       title: `Planos e Preços | ${SITE.brandName}`,
-      description: `Planos ${SITE.brandName}: mensal R$35, trimestral R$90, semestral R$170 e anual R$280. ${SITE.tagline}`,
+      description: `Planos ${SITE.brandName}: mensal R$35, trimestral R$100, semestral R$170 e anual R$300. ${SITE.tagline}`,
       path: "/planos",
     }),
     scripts: [

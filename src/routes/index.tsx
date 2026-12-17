@@ -39,7 +39,7 @@ export const Route = createFileRoute("/")({
             "@type": "AggregateOffer",
             priceCurrency: "BRL",
             lowPrice: "35",
-            highPrice: "280",
+            highPrice: "300",
             offerCount: SITE.plans.length,
             url: `${SITE_URL}/planos`,
             availability: "https://schema.org/InStock",
