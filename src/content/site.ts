@@ -6,9 +6,9 @@ export const SITE: SiteConfig = {
   "siteUrl": "https://tivimateiptv.site",
   "brandName": "TiviMate IPTV",
   "shortName": "TiviMateIPTV",
-  "tagline": "Lista IPTV otimizada para TiviMate Player com EPG, multi-listas e 4K",
-  "homeTitle": "TiviMate IPTV: Lista Otimizada com EPG e 4K para TiviMate",
-  "homeDescription": "TiviMate IPTV com Xtream Codes, guia EPG completo, multi-view e canais em 4K para Android TV, Fire TV Stick e TV Box. Teste grátis de 4h no WhatsApp.",
+  "tagline": "Lista IPTV para TiviMate Player com EPG, 2 telas e teste de 4 horas",
+  "homeTitle": "TiviMate IPTV: Lista com EPG e 4K para TiviMate Player",
+  "homeDescription": "TiviMate IPTV com Xtream Codes e guia EPG para Android TV, Fire TV Stick e TV Box: mais de 35 mil canais e conteúdos, 2 telas simultâneas e teste grátis de 4 horas sem cartão. Feito para assistir sem travar, dependendo da internet e do aparelho.",
   "themeColor": "#16090e",
   "layoutVariant": "spotlight",
   "whatsappPhone": "5562982658713",
@@ -16,9 +16,9 @@ export const SITE: SiteConfig = {
   "whatsappDefaultKeyword": "tivimate iptv",
   "heroBadge": "Compatível TiviMate • Android TV, Fire Stick & Google TV",
   "heroTitleStart": "TiviMate IPTV com",
-  "heroTitleHighlight": "EPG completo e 4K",
-  "heroTitleEnd": "no melhor player de TV",
-  "heroLead": "Extraia tudo do TiviMate IPTV Player: guia de programação em tempo real, zapping instantâneo, modo Multi-View e login direto via Xtream Codes. Teste grátis de 4 horas pelo WhatsApp.",
+  "heroTitleHighlight": "EPG e 4K",
+  "heroTitleEnd": "no TiviMate Player",
+  "heroLead": "Use o TiviMate IPTV Player com guia de programação, Multi-View no Premium e login via Xtream Codes: mais de 35 mil canais e conteúdos e 2 telas simultâneas inclusas. Feito para assistir sem travar, dependendo da internet e do aparelho. Teste grátis de 4 horas sem cartão pelo WhatsApp.",
   "heroPrimaryCta": "Testar no TiviMate Grátis",
   "heroSecondaryCta": "Assinar Lista TiviMate",
   "heroAlt": "Cinema 4K e guia de canais TiviMate IPTV em Android TV",
@@ -44,17 +44,15 @@ export const SITE: SiteConfig = {
       "detail": "Sem cartão pelo WhatsApp"
     }
   ],
-  "ratingCount": "6.100",
-  "reviewCount": "6150",
   "benefitsEyebrow": "Feito para usuários exigentes",
-  "benefitsTitleStart": "A lista perfeita para o",
+  "benefitsTitleStart": "Uma lista feita para o",
   "benefitsTitleHighlight": "TiviMate Player",
-  "benefitsDescription": "O TiviMate é considerado o player mais fluido para Android TV, e nossa lista entrega EPG e streams à altura.",
+  "benefitsDescription": "O TiviMate é um player voltado para Android TV e controle remoto; nossa lista entra via Xtream Codes com EPG. Feito para assistir sem travar, dependendo da internet e do aparelho.",
   "benefits": [
     {
       "icon": "tv",
       "title": "Interface de TV por assinatura",
-      "desc": "Grade EPG horizontal limpa, prévia ao vivo no canto e troca de canal instantânea pelo controle."
+      "desc": "Grade EPG horizontal, prévia ao vivo e troca de canal pelo controle remoto."
     },
     {
       "icon": "layers",
@@ -74,7 +72,7 @@ export const SITE: SiteConfig = {
     {
       "icon": "wifi",
       "title": "Streams H265 de baixa latência",
-      "desc": "Roteamento dedicado reduz atraso em transmissões ao vivo e mantém bitrate estável."
+      "desc": "Codec H265 consome menos internet. Feito para assistir sem travar, dependendo da internet e do aparelho."
     },
     {
       "icon": "headphones",
@@ -111,14 +109,14 @@ export const SITE: SiteConfig = {
   "plansTitle": "Assine a lista para seu TiviMate",
   "plansDescription": "Teste 4 horas grátis no seu TiviMate antes de escolher entre Mensal, Trimestral, Semestral ou Anual.",
   "planFeatures": [
-    "35.000+ Canais ao vivo",
+    "Mais de 35 mil canais e conteúdos",
     "Filmes e Séries atualizados",
     "Qualidade 4K, Full HD, HD, SD",
     "2 telas simultâneas inclusas",
     "Futebol e Esportes ao vivo",
     "Desenhos, Novelas e Kids",
     "Conteúdos Legendados e Dublados",
-    "Servidores H265 sem travamentos",
+    "Feito para assistir sem travar, dependendo da internet e do aparelho",
     "Compatível M3U, Xtream, MAG, HLS",
     "Suporte humano no WhatsApp"
   ],
@@ -137,7 +135,7 @@ export const SITE: SiteConfig = {
       "name": "Trimestral",
       "price": "R$100",
       "period": "3 meses de acesso",
-      "note": "Equivale a R$30,00/mês",
+      "note": "Equivale a R$33,33/mês",
       "keyword": "Plano Trimestral TiviMate IPTV",
       "featured": false
     },
@@ -177,7 +175,7 @@ export const SITE: SiteConfig = {
     {
       "n": "03",
       "title": "Carregue EPG e canais",
-      "desc": "Em segundos toda a grade e o guia de TV ficam prontos em qualidade 4K."
+      "desc": "Aguarde a primeira carga dos canais e do guia EPG no seu aparelho."
     }
   ],
   "fullSteps": [
@@ -199,7 +197,7 @@ export const SITE: SiteConfig = {
     {
       "n": "04",
       "title": "Aguarde a importação dos canais e EPG",
-      "desc": "Em menos de 30 segundos o TiviMate organiza os grupos e a programação."
+      "desc": "Aguarde a primeira carga: o TiviMate organiza os grupos e a programação."
     },
     {
       "n": "05",
@@ -213,7 +211,7 @@ export const SITE: SiteConfig = {
     }
   ],
   "ctaTitleStart": "Deixe seu TiviMate com",
-  "ctaTitleHighlight": "EPG e 4K sem travar",
+  "ctaTitleHighlight": "EPG e 4K no seu aparelho",
   "ctaDescription": "Peça seu login Xtream de teste grátis por 4 horas no WhatsApp e teste agora no TiviMate.",
   "ctaPrimaryLabel": "Pedir Teste TiviMate",
   "ctaSecondaryLabel": "Ver Planos",
@@ -255,7 +253,7 @@ export const SITE: SiteConfig = {
     },
     {
       "q": "Qual a diferença entre TiviMate e Smarters?",
-      "a": "O TiviMate é focado 100% em experiência de TV por assinatura com EPG super rápido em Android TV; o Smarters é multiplataforma (TV, PC e celular)."
+      "a": "O TiviMate é focado em experiência de TV com EPG em Android TV; o Smarters é multiplataforma (TV, PC e celular)."
     },
     {
       "q": "Quais planos existem depois do teste?",
@@ -265,12 +263,12 @@ export const SITE: SiteConfig = {
   "testeEyebrow": "Teste TiviMate 4 Horas",
   "testeTitleStart": "Login Xtream Codes para",
   "testeTitleHighlight": "TiviMate IPTV Player",
-  "testeDescription": "Teste por 4 horas grátis a fluidez do TiviMate com EPG completo e canais em 4K sem informar cartão.",
+  "testeDescription": "Teste grátis de 4 horas, sem cartão, do TiviMate com EPG e mais de 35 mil canais e conteúdos. Feito para assistir sem travar, dependendo da internet e do aparelho.",
   "testeIncludes": [
     "Credenciais Xtream Codes compatíveis com TiviMate Free e Premium",
     "Guia de programação (EPG) sincronizado automaticamente",
     "4 horas grátis sem cartão de crédito",
-    "35.000+ canais ao vivo, filmes, séries e esportes em 4K",
+    "Mais de 35 mil canais e conteúdos",
     "2 telas simultâneas (compatível com Multi-View)",
     "Suporte de configuração via WhatsApp"
   ],
@@ -279,7 +277,7 @@ export const SITE: SiteConfig = {
     "Peça no WhatsApp seu servidor, usuário e senha gratuitos.",
     "Valide canais, EPG e 4K por 4 horas na sua TV."
   ],
-  "footerSummary": "TiviMate IPTV fornece acesso IPTV compatível com TiviMate Player via Xtream Codes, com EPG completo, 35.000+ canais em 4K, 2 telas e suporte humano.",
+  "footerSummary": "TiviMate IPTV fornece acesso IPTV compatível com TiviMate Player via Xtream Codes, com EPG, mais de 35 mil canais e conteúdos, 2 telas simultâneas e suporte humano. Feito para assistir sem travar, dependendo da internet e do aparelho.",
   "legalNotice": "TiviMate é um player independente desenvolvido para Android TV. Não somos afiliados ao desenvolvedor do app; fornecemos suporte de compatibilidade e acesso.",
   "extraPages": [
     {

@@ -41,7 +41,7 @@ export const Route = createFileRoute("/blog/$slug")({
             keywords: [loaderData.category, SITE.brandName, "IPTV", "Streaming 4K"],
             image: loaderData.image.startsWith("http") ? loaderData.image : `${SITE_URL}${loaderData.image}`,
             datePublished: loaderData.date,
-            dateModified: loaderData.date,
+            dateModified: "2026-12-25",
             author: { "@type": "Organization", name: loaderData.author, url: SITE_URL },
             publisher: {
               "@type": "Organization",

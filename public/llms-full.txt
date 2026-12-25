@@ -1,23 +1,23 @@
 # TiviMate IPTV
 
-> Lista IPTV otimizada para TiviMate Player com EPG, multi-listas e 4K. TiviMate IPTV com Xtream Codes, guia EPG completo, multi-view e canais em 4K para Android TV, Fire TV Stick e TV Box. Teste grátis de 4h no WhatsApp.
+> Lista IPTV otimizada para TiviMate Player com EPG, multi-listas e 4K. TiviMate IPTV com Xtream Codes, guia EPG, multi-view e canais em 4K para Android TV, Fire TV Stick e TV Box. Teste grátis de 4h no WhatsApp.
 
 ## Visão Geral e Fatos Verificáveis
 - **Site oficial:** https://tivimateiptv.site/
 - **Marca:** TiviMate IPTV
 - **País / Idioma:** Brasil (pt-BR)
-- **Catálogo:** 35.000+ canais ao vivo, filmes, séries, esportes e programação infantil
+- **Catálogo:** mais de 35 mil canais e conteúdos
 - **Qualidade e codecs:** 4K, Full HD, HD, SD e H265 (HEVC)
 - **Conexões simultâneas:** 2 telas inclusas por assinatura
-- **Internet recomendada:** 5 Mbps (SD), 10 Mbps (HD), 15 Mbps (Full HD), 25+ Mbps (4K H265)
+- **Internet recomendada:** 5 Mbps (SD), 10 Mbps (HD), 15 Mbps (Full HD), 30 Mbps (4K H265)
 - **Aplicativos compatíveis:** XCIPTV Player, IPTV Smarters Pro, TiviMate, SmartOne, DuplexPlay, VLC (M3U / Xtream Codes / HLS)
 - **Teste grátis:** Sim, sem cartão de crédito e sem cobrança automática
 - **Atendimento humano:** WhatsApp +55 62 98265-8713
 
 ## Páginas Principais
 - [Página Inicial](https://tivimateiptv.site/): TiviMate IPTV: Lista Otimizada com EPG e 4K para TiviMate
-- [Planos e Preços](https://tivimateiptv.site/planos): Mensal (R$35), Trimestral (R$90), Semestral (R$170) e Anual (R$280) com 2 telas.
-- [Teste Grátis](https://tivimateiptv.site/teste): Teste por 4 horas grátis a fluidez do TiviMate com EPG completo e canais em 4K sem informar cartão.
+- [Planos e Preços](https://tivimateiptv.site/planos): Mensal (R$35), Trimestral (R$100), Semestral (R$170) e Anual (R$300) com 2 telas.
+- [Teste Grátis](https://tivimateiptv.site/teste): Teste grátis de 4 horas, sem cartão, do TiviMate com EPG e mais de 35 mil canais e conteúdos.
 - [Como Funciona](https://tivimateiptv.site/como-funciona): Passo a passo de instalação e ativação em minutos.
 - [Benefícios](https://tivimateiptv.site/beneficios): Estabilidade H265, grade EPG, VOD atualizado e suporte no WhatsApp.
 - [Perguntas Frequentes (FAQ)](https://tivimateiptv.site/faq): Respostas diretas sobre compatibilidade, internet e pagamento.
@@ -29,9 +29,9 @@
 | Plano | Duração | Preço Total | Equivalente/mês | Telas |
 | --- | --- | --- | --- | --- |
 | Mensal | 1 mês de acesso | R$35 | Sem fidelidade | 2 simultâneas |
-| Trimestral | 3 meses de acesso | R$90 | Equivale a R$30,00/mês | 2 simultâneas |
+| Trimestral | 3 meses de acesso | R$100 | Equivale a R$33,33/mês | 2 simultâneas |
 | Semestral | 6 meses de acesso | R$170 | Equivale a R$28,33/mês | 2 simultâneas |
-| Anual | 12 meses de acesso | R$280 | Equivale a R$23,33/mês | 2 simultâneas |
+| Anual | 12 meses de acesso | R$300 | Equivale a R$25,00/mês | 2 simultâneas |
 
 ## Perguntas Frequentes (Respostas Diretas)
 - **O aplicativo TiviMate já vem com canais?** Não. O TiviMate é apenas o player (reprodutor). Você precisa adicionar uma lista IPTV via Xtream Codes ou M3U, exatamente o acesso que fornecemos.
@@ -56,18 +56,18 @@
 ## Contexto Completo
 
 ## Diferenciais Técnicos
-- **Interface de TV por assinatura:** Grade EPG horizontal limpa, prévia ao vivo no canto e troca de canal instantânea pelo controle.
+- **Interface de TV por assinatura:** Grade EPG horizontal limpa, prévia ao vivo no canto e troca de canal pelo controle remoto.
 - **Login Xtream Codes nativo:** Adicione servidor, usuário e senha direto no TiviMate sem precisar digitar URLs gigantes.
 - **Suporte a Multi-View e AFR:** Com 2 conexões simultâneas nos nossos planos, acompanhe duas partidas na mesma tela do TiviMate Premium.
 - **Canais 4K + VOD organizados:** Categorias limpas no Brasil, esportes ao vivo, filmes, séries e conteúdo infantil.
-- **Streams H265 de baixa latência:** Roteamento dedicado reduz atraso em transmissões ao vivo e mantém bitrate estável.
+- **Streams H265 de baixa latência:** Codec H265 consome menos internet. Feito para assistir sem travar, dependendo da internet e do aparelho.
 - **Configuração guiada:** Ajudamos a adicionar a playlist, atualizar o EPG e configurar buffer ideal no TiviMate.
 
 ## Passo a Passo de Ativação
 01. **Instale o TiviMate no dispositivo:** Disponível na Google Play Store (Android TV/TV Box) ou via Downloader no Fire Stick.
 02. **Escolha Adicionar Playlist > Xtream Codes:** É o método mais rápido e que já importa automaticamente o guia EPG.
 03. **Solicite o teste de 4h no WhatsApp:** Enviamos as credenciais exatas prontas para inserir no TiviMate.
-04. **Aguarde a importação dos canais e EPG:** Em menos de 30 segundos o TiviMate organiza os grupos e a programação.
+04. **Aguarde a importação dos canais e EPG:** Aguarde a primeira carga: o TiviMate organiza os grupos e a programação.
 05. **Ajuste buffer e favoritos:** Marque canais preferidos e ajuste o tamanho do buffer se sua rede oscilar.
 06. **Ative seu plano após o teste:** Planos com 2 telas simultâneas a partir de R$35/mês via Pix ou cartão.
 

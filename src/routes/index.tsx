@@ -336,7 +336,7 @@ function GeoSummarySection() {
             <dl className="mt-5 grid grid-cols-2 gap-4 border-t border-white/10 pt-5 text-sm">
               <div>
                 <dt className="text-xs uppercase tracking-wider text-muted-foreground">Catálogo</dt>
-                <dd className="mt-1 font-semibold text-foreground">35.000+ canais e VOD</dd>
+                <dd className="mt-1 font-semibold text-foreground">Mais de 35 mil canais e conteúdos</dd>
               </div>
               <div>
                 <dt className="text-xs uppercase tracking-wider text-muted-foreground">Conexões</dt>
@@ -347,8 +347,8 @@ function GeoSummarySection() {
                 <dd className="mt-1 font-semibold text-foreground">4K, Full HD, HD e H265</dd>
               </div>
               <div>
-                <dt className="text-xs uppercase tracking-wider text-muted-foreground">Internet mínima</dt>
-                <dd className="mt-1 font-semibold text-foreground">15 Mbps (FHD) / 25 Mbps (4K)</dd>
+                <dt className="text-xs uppercase tracking-wider text-muted-foreground">Internet de referência</dt>
+                <dd className="mt-1 font-semibold text-foreground">15 Mbps (FHD) / 30 Mbps (4K)</dd>
               </div>
             </dl>
           </div>

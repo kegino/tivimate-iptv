@@ -39,7 +39,7 @@ function ComoFunciona() {
         <Breadcrumb items={[{ label: "Início", to: "/" }, { label: "Como Funciona" }]} />
       </div>
       <section className="container-page pb-20">
-        <SectionHeading
+        <SectionHeading as="h1"
           eyebrow={SITE.stepsEyebrow}
           title={<>Ativação <span className="text-primary">simples e rápida</span></>}
           description={`Veja os 6 passos para configurar e assistir em ${SITE.brandName}.`}

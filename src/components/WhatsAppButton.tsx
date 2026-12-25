@@ -10,6 +10,7 @@ interface Props {
   size?: "sm" | "md" | "lg";
   className?: string;
   ariaLabel?: string;
+  href?: string;
 }
 
 const base =
@@ -35,10 +36,11 @@ export function WhatsAppButton({
   size = "md",
   className,
   ariaLabel,
+  href,
 }: Props) {
   return (
     <a
-      href={whatsappUrl(keyword)}
+      href={href ?? whatsappUrl(keyword)}
       target="_blank"
       rel="noopener noreferrer"
       aria-label={ariaLabel ?? `${label} via WhatsApp`}

@@ -10,7 +10,7 @@ import { SITE } from "@/content/site";
 export const Route = createFileRoute("/teste")({
   head: () =>
     pageMeta({
-      title: `Teste Grátis | ${SITE.brandName}`,
+      title: `Teste Grátis de 4 Horas | ${SITE.brandName}`,
       description: SITE.testeDescription,
       path: "/teste",
     }),
@@ -27,6 +27,7 @@ function TestePage() {
         <div className="grid gap-10 lg:grid-cols-2 lg:items-start">
           <div>
             <SectionHeading
+              as="h1"
               eyebrow={SITE.testeEyebrow}
               title={<>{SITE.testeTitleStart} <span className="text-primary">{SITE.testeTitleHighlight}</span></>}
               description={SITE.testeDescription}
@@ -40,7 +41,7 @@ function TestePage() {
               ))}
             </ul>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-              <WhatsAppButton keyword={SITE.whatsappDefaultKeyword} label="Solicitar Teste Grátis" variant="whatsapp" size="lg" />
+              <WhatsAppButton keyword={SITE.whatsappDefaultKeyword} label="Solicitar teste de 4 horas" variant="whatsapp" size="lg" />
               <WhatsAppButton href={CHECKOUT_URL} keyword={`Assinatura ${SITE.brandName}`} label="Assinar Agora" variant="secondary" size="lg" />
             </div>
           </div>

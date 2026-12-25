@@ -55,7 +55,7 @@ function PlanosPage() {
         <Breadcrumb items={[{ label: "Início", to: "/" }, { label: "Planos" }]} />
       </div>
       <section className="container-page pb-20">
-        <SectionHeading
+        <SectionHeading as="h1"
           eyebrow={SITE.plansEyebrow}
           title={<>Escolha o plano ideal <span className="text-primary">para seu uso</span></>}
           description={SITE.plansDescription}

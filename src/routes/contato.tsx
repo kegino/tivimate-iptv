@@ -46,7 +46,7 @@ function ContatoPage() {
         <Breadcrumb items={[{ label: "Início", to: "/" }, { label: "Contato" }]} />
       </div>
       <section className="container-page pb-20">
-        <SectionHeading
+        <SectionHeading as="h1"
           eyebrow="Atendimento"
           title={<>Fale com a equipe <span className="text-primary">{SITE.brandName}</span></>}
           description="Atendimento direto pelo WhatsApp todos os dias. Escolha o assunto abaixo para iniciar."

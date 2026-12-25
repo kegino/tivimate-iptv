@@ -23,7 +23,7 @@ function BeneficiosPage() {
         <Breadcrumb items={[{ label: "Início", to: "/" }, { label: "Benefícios" }]} />
       </div>
       <section className="container-page pb-20">
-        <SectionHeading
+        <SectionHeading as="h1"
           eyebrow={SITE.benefitsEyebrow}
           title={
             <>

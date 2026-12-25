@@ -46,7 +46,7 @@ function BlogIndex() {
         <Breadcrumb items={[{ label: "Início", to: "/" }, { label: "Blog" }]} />
       </div>
       <section className="container-page pb-20">
-        <SectionHeading
+        <SectionHeading as="h1"
           eyebrow={`Blog ${SITE.brandName}`}
           title={<>Guias e tutoriais <span className="text-primary">práticos</span></>}
           description={`Conteúdo direto para instalar, configurar e evitar problemas no seu aparelho com ${SITE.brandName}.`}

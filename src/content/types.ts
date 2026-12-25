@@ -89,8 +89,6 @@ export interface SiteConfig {
   heroSecondaryCta: string;
   heroAlt: string;
   heroSpecs: NicheHighlightCard[];
-  ratingCount: string;
-  reviewCount: string;
   benefitsEyebrow: string;
   benefitsTitleStart: string;
   benefitsTitleHighlight: string;
